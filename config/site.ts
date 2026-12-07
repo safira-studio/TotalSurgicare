@@ -79,6 +79,14 @@ export const siteConfig = {
       title: "Orthopaedic",
       items: [],
     },
+    {
+      title: "Doctors",
+      items: [],
+    },
+    {
+      title: "Blog",
+      items: [],
+    },
   ],
   contact: {
     phone: {

@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { metadataMap } from '@/components/data/metadataMap'
+import { articles } from '@/components/data/blog'
 import { cities, toCitySlug, type CityKey } from '@/components/data/cities'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,6 +18,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/terms-conditions',
         '/elderly-care',
         '/orthopaedic',
+        '/doctors',
+        '/blog',
+        '/for-hospital',
         '/pune',
         '/mumbai',
     ].map((route) => ({
@@ -45,5 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         }))
     )
 
-    return [...routes, ...treatmentRoutes, ...cityRoutes]
+    const blogRoutes = articles.map((post) => ({
+        url: `${baseUrl}/blog/${post.slug}`,
+        lastModified: new Date(post.date),
+        changeFrequency: 'monthly' as const,
+        priority: 0.6,
+    }))
+
+    return [...routes, ...treatmentRoutes, ...cityRoutes, ...blogRoutes]
 }

@@ -91,6 +91,30 @@ const Footer = () => {
                 <li>
                   <Link
                     className="text-gray-300 hover:text-white text-sm transition-colors"
+                    href="/doctors"
+                  >
+                    Our Doctors
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    className="text-gray-300 hover:text-white text-sm transition-colors"
+                    href="/blog"
+                  >
+                    Blog
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    className="text-gray-300 hover:text-white text-sm transition-colors"
+                    href="/for-hospital"
+                  >
+                    For Hospitals
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    className="text-gray-300 hover:text-white text-sm transition-colors"
                     href="/contact"
                   >
                     Contact

@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 
 import type { CityConfig } from "./types";
+import { googleReviews } from "@/components/data/reviews";
 
 const PAGE_TITLE = "Advanced Multispeciality Surgical Care in Pune";
 
@@ -102,38 +103,7 @@ export const puneConfig: CityConfig = {
   testimonialsIntro:
     "Read genuine feedback from patients who trusted Total Surgicare for advanced surgical treatment, compassionate care, and successful recovery across multiple specialties.",
 
-  reviews: [
-    {
-      author: "Rahat Sayyed",
-      rating: 5,
-      content:
-        "The medical team provided exceptional care during my treatment. I felt like I was in safe hands throughout the whole process.",
-    },
-    {
-      author: "Akash Patil",
-      rating: 5,
-      content:
-        "The doctors were professional and attentive to my needs. The clinic facilities are modern and clean.",
-    },
-    {
-      author: "Om Gupta",
-      rating: 4,
-      content:
-        "I've been a patient for 3 years and the quality of care has always been excellent. Highly recommended!",
-    },
-    {
-      author: "Faizan Shaikh",
-      rating: 5,
-      content:
-        "The staff is friendly and the wait times are minimal. I appreciate how efficiently the clinic is run.",
-    },
-    {
-      author: "Manisha Deshmukh",
-      rating: 5,
-      content:
-        "My experience with the specialists was outstanding. They took the time to explain everything clearly.",
-    },
-  ],
+  reviews: googleReviews,
 
   address: {
     street:
