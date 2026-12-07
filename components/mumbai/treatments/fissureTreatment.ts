@@ -5,31 +5,13 @@ export const fissureTreatmentMumbai: MedicalCondition = {
   slug: "fissure-treatment",
   name: "Fissure",
   overview: {
-    title: "Best Fissure Treatment in Mumbai with Advanced Laser Surgery",
+    title: "Fissure Treatment in Mumbai with Advanced Laser Surgery",
     brief:
       "Looking for fissure treatment in Mumbai? Total Surgicare provides comprehensive evaluation and treatment for anal fissures, including conservative care and minimally invasive surgical options for patients with persistent or chronic fissures. Our surgical team assesses the severity, duration, symptoms, and underlying causes before recommending an appropriate treatment plan.",
     alternateNames: [
       { language: "Also called", name: "Anal Fissure Treatment" },
       { language: "Marathi", name: "गुदद्वाराला भेग" },
       { language: "Hindi", name: "गुदा विदर" },
-    ],
-    badges: [
-      {
-        title: "Minimally Invasive Treatment",
-        description: "Modern surgical techniques",
-      },
-      {
-        title: "Experienced Proctologists",
-        description: "Specialized anorectal care",
-      },
-      {
-        title: "Individual Treatment Planning",
-        description: "Treatment based on fissure severity",
-      },
-      {
-        title: "Recovery Support",
-        description: "Post-treatment guidance and follow-up",
-      },
     ],
   },
   aboutCondition: {
@@ -305,38 +287,6 @@ export const fissureTreatmentMumbai: MedicalCondition = {
     {
       title: "Post-Treatment Guidance",
       description: "Support with diet, bowel habits and recovery.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get fissure treatment in Mumbai?",
-      answer:
-        "Total Surgicare provides evaluation and treatment for anal fissures in Mumbai.",
-    },
-    {
-      question: "Can an anal fissure heal without surgery?",
-      answer:
-        "Yes. Many acute fissures improve with fibre, hydration, stool management and prescribed medication. Chronic fissures may require surgical treatment.",
-    },
-    {
-      question: "Is fissure surgery painful?",
-      answer:
-        "Anaesthesia is used during surgery. Post-operative discomfort can occur and is managed according to the surgeon's instructions.",
-    },
-    {
-      question: "How long does fissure treatment take?",
-      answer:
-        "Treatment duration and recovery depend on the type of procedure and the severity of the fissure.",
-    },
-    {
-      question: "Can fissures come back after treatment?",
-      answer:
-        "Recurrence can occur, especially when constipation and straining continue. Following dietary and bowel-management advice can help reduce recurrence.",
-    },
-    {
-      question: "How do I book an appointment in Mumbai?",
-      answer:
-        "Contact Total Surgicare to schedule a consultation with the proctology team.",
     },
   ],
 };

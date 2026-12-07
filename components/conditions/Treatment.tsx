@@ -23,7 +23,7 @@ const TreatmentStages = ({
             >
               <div className="flex items-center mb-4">
                 <div className="w-10 h-10 bg-clinic-primary text-white flex items-center justify-center rounded-full font-semibold mr-3">
-                  {index}
+                  {index + 1}
                 </div>
                 <h3 className="text-lg md:text-xl font-onest text-gray-800">
                   {stage.title}

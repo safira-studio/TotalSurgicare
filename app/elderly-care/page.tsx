@@ -135,7 +135,7 @@ const ElderlyCarePage = () => {
       <section className="py-16 px-4 bg-gradient-to-r from-clinic-primary to-clinic-dark">
         <div className="container mx-auto text-center text-white">
           <h2 className="text-3xl md:text-4xl font-onest mb-6">
-            Ready to Provide the Best Care for Your Loved Ones?
+            Ready to Arrange Care for Your Loved Ones?
           </h2>
           <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto opacity-90">
             Contact us today to discuss your elderly care needs. Our team is
@@ -152,7 +152,7 @@ const ElderlyCarePage = () => {
               </Button>
             </Link>
             <Link
-              href={`https://wa.me/${siteConfig.contact.phone.primary}`}
+              href={siteConfig.contact.whatsappUrl}
               rel="noopener noreferrer"
               target="_blank"
             >

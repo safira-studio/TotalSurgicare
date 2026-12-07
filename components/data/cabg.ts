@@ -366,7 +366,7 @@ export const coronaryArteryBypassGraftingCabg: MedicalCondition = {
     {
       title: "State-of-the-Art Cardiac Facility",
       description:
-        "We have advanced cardiac catheterization labs, modern operating theaters equipped with the latest technology, and dedicated cardiac ICU facilities to ensure the best outcomes for our patients.",
+        "We have advanced cardiac catheterization labs, modern operating theaters equipped with the latest technology, and dedicated cardiac ICU facilities to ensure good outcomes for our patients.",
     },
     {
       title: "Comprehensive Pre and Post-Operative Care",

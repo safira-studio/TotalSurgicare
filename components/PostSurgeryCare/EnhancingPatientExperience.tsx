@@ -102,38 +102,7 @@ const EnhancingPatientExperience = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="bg-white rounded-lg p-6 shadow-md">
-                <div className="text-3xl font-bold text-clinic-dark mb-2">
-                  98%
-                </div>
-                <div className="text-sm text-gray-600">
-                  Patient Satisfaction Rate
-                </div>
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="bg-white rounded-lg p-6 shadow-md">
-                <div className="text-3xl font-bold text-clinic-dark mb-2">
-                  45%
-                </div>
-                <div className="text-sm text-gray-600">
-                  Faster Recovery Times
-                </div>
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="bg-white rounded-lg p-6 shadow-md">
-                <div className="text-3xl font-bold text-clinic-dark mb-2">
-                  80%
-                </div>
-                <div className="text-sm text-gray-600">
-                  Reduced Anxiety Levels
-                </div>
-              </div>
-            </div>
-          </div>
+          
 
           <div className="text-center mt-8">
             <Button

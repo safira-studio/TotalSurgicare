@@ -1,17 +1,17 @@
 import { NextResponse } from "next/server";
 import { google } from "googleapis";
 
-export async function POST(req: Request) {
-  const body = await req.json();
-  const { name, email, phone, gender, specialty, reason } = body;
+import { leadSchema } from "@/lib/leadSchema";
 
-  // Validate input
-  if (!name || !email || !phone || !specialty || !reason) {
-    return NextResponse.json(
-      { error: "Missing required fields" },
-      { status: 400 }
-    );
+export async function POST(req: Request) {
+  const parsed = leadSchema.safeParse(await req.json().catch(() => null));
+
+  if (!parsed.success) {
+    return NextResponse.json({ error: "Invalid enquiry" }, { status: 400 });
   }
+
+  const { name, email, phone, city, otherCity, procedure, insurance } =
+    parsed.data;
 
   const calendarId = process.env.GOOGLE_CALENDAR_ID; // Must be set to the calendarId of the "SurgicareAppointment" calendar
   const serviceAccountEmail = process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL;
@@ -35,18 +35,15 @@ export async function POST(req: Request) {
     const calendar = google.calendar({ version: "v3", auth });
 
     // Schedule event at current time in IST
-    const now = new Date();
-    const startTime = new Date(
-      now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" })
-    );
+    const startTime = new Date();
     const endTime = new Date(startTime.getTime() + 30 * 60 * 1000); // 30-minute appointment
 
     // Create event
     const event = await calendar.events.insert({
       calendarId,
       requestBody: {
-        summary: `TOTAL SURGICARE ${specialty} Consultation`,
-        description: `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nGender: ${gender}\nReason: ${reason}`,
+        summary: `TOTAL SURGICARE ${procedure} Consultation`,
+        description: `Name: ${name}\nPhone: ${phone}\nCity: ${city === "Other" ? otherCity : city}\nProcedure: ${procedure}\nInsurance: ${insurance}\nEmail: ${email || "-"}`,
         start: { dateTime: startTime.toISOString(), timeZone: "Asia/Kolkata" },
         end: { dateTime: endTime.toISOString(), timeZone: "Asia/Kolkata" },
         reminders: {
@@ -61,11 +58,11 @@ export async function POST(req: Request) {
       message: "Appointment booked successfully.",
       event_id: event.data.id,
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Booking error:", error);
 
     return NextResponse.json(
-      { error: "Internal server error", details: error.message },
+      { error: "Internal server error" },
       { status: 500 }
     );
   }

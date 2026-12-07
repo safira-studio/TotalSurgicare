@@ -12,19 +12,18 @@ import ChatWidget from "@/components/chatWidget";
 
 export const metadata: Metadata = {
   title: {
-    default: siteConfig.name,
-    template: `%s - ${siteConfig.name}`,
+    default: "Total Surgicare – Surgery Coordination in Pune & Mumbai",
+    template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  keywords: "Surgical Treatments in Pune",
+  keywords: "Surgery coordination in Pune and Mumbai",
 
   icons: {
     icon: "/favicon.ico",
   },
   openGraph: {
-    title: "Total Surgicare: Best Surgical Care in Pune",
-    description:
-      "Total Surgicare provides expert surgical care in Pune for Piles, Hernia, Kidney Stones, Cataract, Gynecology, IVF, and more.",
+    title: "Total Surgicare – Surgery Coordination in Pune & Mumbai",
+    description: siteConfig.description,
     url: "https://totalsurgicare.com",
     siteName: "Total Surgicare",
     images: [
@@ -96,7 +95,7 @@ export default function RootLayout({
           fontSans.variable
         )}
       >
-        <div className="relative h-screen">
+        <div className="relative min-h-screen">
           {/* First focusable element on the page: lets keyboard users jump
               past ~40 navigation links straight to the content. */}
           <a
@@ -120,13 +119,14 @@ export default function RootLayout({
 
 const schemaOrgData = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "MedicalBusiness",
   name: "Total Surgicare",
   image:
     "https://totalsurgicare.com/_next/image?url=%2Flogo.png&w=256&q=75",
-  "@id": "",
+  "@id": "https://totalsurgicare.com/#business",
+  areaServed: ["Pune", "Mumbai"],
   url: "https://totalsurgicare.com/",
-  telephone: "9665551712",
+  telephone: "+91-9665551711",
   address: {
     "@type": "PostalAddress",
     streetAddress:

@@ -1,11 +1,10 @@
 import { Button } from "@/components/ui/button";
-import { NumberTicker } from "@/components/ui/number-ticker";
 import Image from "next/image";
 import Link from "next/link";
-import clsx from "clsx";
+import ConfirmedStats from "./ConfirmedStats";
 
 interface HeroProps {
-  /** Overrides the default "Total Surgicare" H1. Landing pages pass a keyword-led heading. */
+  /** Overrides the default homepage H1. Landing pages pass a keyword-led heading. */
   title?: React.ReactNode;
   /** Replaces the short brand tagline with a descriptive intro paragraph. */
   description?: string;
@@ -19,32 +18,13 @@ export default function Hero({ title, description }: HeroProps) {
         <div className="w-full relative flex flex-col lg:flex-row">
           {/* left side title */}
           <div className="w-full lg:w-1/2 p-5 lg:py-12 max-lg:text-center">
-            <h1
-              className={clsx(
-                "font-onest mt-2 sm:mt-3 md:mt-7 lg:mt-10 text-clinic-accent",
-                title
-                  ? "text-3xl md:text-4xl xl:text-5xl leading-tight max-w-xl max-lg:mx-auto"
-                  : "text-5xl md:text-7xl"
-              )}
-            >
-              {title ?? (
-                <>
-                  Total <br />
-                  Surgicare
-                </>
-              )}
+            <h1 className="font-onest mt-2 sm:mt-3 md:mt-7 lg:mt-10 text-clinic-accent text-3xl md:text-4xl xl:text-5xl leading-tight max-w-xl max-lg:mx-auto">
+              {title ?? "Planned surgery in Pune & Mumbai"}
             </h1>
-            {description ? (
-              <p className="text-sm md:text-base ml-2 my-4 text-gray-600 leading-relaxed max-w-xl max-lg:mx-auto">
-                {description}
-              </p>
-            ) : (
-              <div className="text-sm ml-2 my-4 text-clinic-accent max-lg:hidden">
-                We treat{" "}
-                <span className="text-gray-500">not only symptoms</span> -<br />
-                We care <span className="text-gray-500">about each person.</span>
-              </div>
-            )}
+            <p className="text-sm md:text-base ml-2 my-4 text-gray-600 leading-relaxed max-w-xl max-lg:mx-auto">
+              {description ??
+                "We arrange your surgery from the first doctor call to pick and drop, with help for cashless mediclaim."}
+            </p>
             <Link href="/contact">
               <Button
                 className="rounded-full bg-clinic-secondary hover:bg-clinic-secondaryDark text-white px-6 mt-4"
@@ -58,54 +38,7 @@ export default function Hero({ title, description }: HeroProps) {
                 <p className="text-xs text-gray-500 mb-2">
                   Results we are proud of
                 </p>
-                <div className="flex justify-evenly lg:justify-between gap-3">
-                  <div className="flex flex-col max-lg:items-center justify-center">
-                    <div className="flex items-center font-semibold text-clinic-dark">
-                      <NumberTicker
-                        className="text-2xl lg:text-3xl font-semibold text-clinic-dark"
-                        decimalPlaces={0}
-                        value={10}
-                      />
-                      <span className="ml-1">+</span>
-                    </div>
-                    <div className="text-xs md:text-base text-gray-600">
-                      years of
-                      <br />
-                      experience
-                    </div>
-                  </div>
-                  <div className="flex flex-col max-lg:items-center justify-center">
-                    <div className="flex items-center text-3xl font-semibold text-clinic-dark">
-                      <NumberTicker
-                        className="text-2xl lg:text-3xl font-semibold text-clinic-dark"
-                        decimalPlaces={0}
-                        value={20}
-                      />
-                      <span className="ml-1">+</span>
-                    </div>
-                    <div className="text-xs md:text-base text-gray-600">
-                      highly qualified
-                      <br />
-                      doctors
-                    </div>
-                  </div>
-
-                  <div className="flex flex-col max-lg:items-center justify-center">
-                    <div className="flex items-center text-3xl font-semibold text-clinic-dark">
-                      <NumberTicker
-                        className="text-2xl lg:text-3xl font-semibold text-clinic-dark"
-                        decimalPlaces={0}
-                        value={100}
-                      />
-                      <span className="ml-1">%</span>
-                    </div>
-                    <div className="text-xs md:text-base text-gray-600">
-                      digital
-                      <br />
-                      diagnostics
-                    </div>
-                  </div>
-                </div>
+                <ConfirmedStats />
               </div>
             </div>
           </div>
@@ -126,12 +59,7 @@ export default function Hero({ title, description }: HeroProps) {
             {/* Sits lower on landing pages, where the longer intro paragraph
                 reaches into the default badge position. */}
             <div
-              className={clsx(
-                "absolute left-4 sm:left-6 lg:left-16 bg-gray-500/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs sm:text-sm text-clinic-accent",
-                description
-                  ? "top-56 sm:top-56 lg:top-72"
-                  : "top-40 sm:top-40 lg:top-48"
-              )}
+              className="absolute left-4 sm:left-6 lg:left-16 bg-gray-500/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs sm:text-sm text-clinic-accent top-56 sm:top-56 lg:top-72"
             >
               Reliability
             </div>

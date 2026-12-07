@@ -1,9 +1,9 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Total Surgicare: Best Surgical Care in Pune",
+  name: "Total Surgicare",
   description:
-    "Total Surgicare provides consultation for 50+ diseases and treatments such as Piles, Hernia, Kidney Stones, Cataract, Gynecomastia, Abortion, IVF, etc. across.",
+    "Surgery coordination in Pune & Mumbai for piles, hernia, gallbladder stones, circumcision, varicose veins and more. Free call with a doctor, cashless mediclaim, pick & drop.",
   tagline: "Your Health, Our Priority",
   navItems: [
     {
@@ -23,7 +23,7 @@ export const siteConfig = {
         "Gallstone surgery",
         "Appendectomy",
         "Inguinal Hernia Surgery",
-        "Umbillical Hernia surgery",
+        "Umbilical Hernia surgery",
       ],
     },
     {
@@ -60,7 +60,7 @@ export const siteConfig = {
       items: ["Varicose Veins", "AV Fistula"],
     },
     {
-      title: "Opthalmology",
+      title: "Ophthalmology",
       items: ["Cataract"],
     },
     {
@@ -80,10 +80,6 @@ export const siteConfig = {
       items: [],
     },
     {
-      title: "Doctors",
-      items: [],
-    },
-    {
       title: "Blog",
       items: [],
     },
@@ -93,9 +89,11 @@ export const siteConfig = {
       primary: "+91-9665551711",
       secondary: "+91-9665551712",
     },
+    // wa.me needs digits only: no "+", spaces or dashes.
+    whatsappUrl: "https://wa.me/919665551711",
     email: {
       primary: "totalsurgicare@gmail.com",
-      support: "support@totalsurgicare.com",
+      support: "totalsurgicare@gmail.com",
     },
     address: {
       street: "One Place, 501 B, 5th Floor,Cabin No 2, Kimaya Clinic",

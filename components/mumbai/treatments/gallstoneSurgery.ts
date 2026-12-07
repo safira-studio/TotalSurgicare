@@ -6,7 +6,7 @@ export const gallstoneSurgeryMumbai: MedicalCondition = {
   name: "Gallstone",
   overview: {
     title:
-      "Best Gallstone Surgery in Mumbai with Advanced Laparoscopic Treatment",
+      "Gallstone Surgery in Mumbai with Advanced Laparoscopic Treatment",
     brief:
       "Looking for gallstone surgery in Mumbai? Total Surgicare provides surgical treatment for symptomatic gallstones using modern laparoscopic techniques. Laparoscopic gallbladder surgery uses small incisions and can help reduce surgical trauma, post-operative discomfort, and recovery time compared with traditional open surgery in suitable patients.",
     alternateNames: [
@@ -14,24 +14,6 @@ export const gallstoneSurgeryMumbai: MedicalCondition = {
       { language: "Also called", name: "Cholecystectomy" },
       { language: "Marathi", name: "पित्ताशयातील खडे" },
       { language: "Hindi", name: "पित्त की पथरी" },
-    ],
-    badges: [
-      {
-        title: "Laparoscopic Surgery",
-        description: "Minimally invasive surgical approach",
-      },
-      {
-        title: "Small Incisions",
-        description: "Smaller surgical openings compared with traditional surgery",
-      },
-      {
-        title: "Experienced Surgeons",
-        description: "Specialized surgical care",
-      },
-      {
-        title: "Recovery Support",
-        description: "Post-operative guidance and follow-up",
-      },
     ],
   },
   aboutCondition: {
@@ -251,38 +233,6 @@ export const gallstoneSurgeryMumbai: MedicalCondition = {
     {
       title: "Complete Follow-Up Care",
       description: "Support from consultation through recovery.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get gallstone surgery in Mumbai?",
-      answer:
-        "Total Surgicare provides gallstone evaluation and laparoscopic gallbladder surgery in Mumbai.",
-    },
-    {
-      question: "Do all gallstones require surgery?",
-      answer:
-        "No. Some gallstones do not cause symptoms and may only require monitoring. Symptomatic or complicated gallstones may require surgical treatment.",
-    },
-    {
-      question: "Is laparoscopic gallstone surgery safe?",
-      answer:
-        "Laparoscopic cholecystectomy is a commonly performed surgical procedure. Your surgeon will assess your health and gallbladder condition before recommending surgery.",
-    },
-    {
-      question: "How long does gallstone surgery take?",
-      answer:
-        "The duration depends on the patient's condition and the complexity of the surgery. Your surgeon can provide an estimated procedure time after evaluation.",
-    },
-    {
-      question: "Can gallstones come back after gallbladder removal?",
-      answer:
-        "The gallbladder is removed during cholecystectomy, so gallstones cannot form inside the removed gallbladder.",
-    },
-    {
-      question: "How can I book an appointment?",
-      answer:
-        "Contact Total Surgicare to schedule a consultation with the surgical team in Mumbai.",
     },
   ],
 };

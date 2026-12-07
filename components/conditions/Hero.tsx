@@ -8,9 +8,14 @@ import {
   CircleArrowDown,
 } from "lucide-react";
 import InfoIcon from "./InfoIcon";
+import KeyFacts from "./KeyFacts";
+import type { KeyFacts as Facts } from "@/components/data/keyFacts";
 
 interface Heroprops {
+  /** Page H1: procedure and city. */
   title: string;
+  /** Confirmed price and stay. Replaces the intro and badges when present. */
+  facts?: Facts;
   brief: string;
   alternateNames?: {
     language: string;
@@ -28,7 +33,7 @@ const defaultBadges = [
   { title: "Quick Recovery", description: "Return to normal activities fast" },
 ];
 
-const Hero = ({ title, brief, alternateNames, badges }: Heroprops) => {
+const Hero = ({ title, brief, alternateNames, badges, facts }: Heroprops) => {
   const heroBadges = badges && badges.length > 0 ? badges : defaultBadges;
   return (
     <section className="relative min-h-screen overflow-hidden">
@@ -57,25 +62,31 @@ const Hero = ({ title, brief, alternateNames, badges }: Heroprops) => {
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-onest text-white leading-tight mb-4 lg:mb-6 font-bold">
               {title}
             </h1>
-            <p className="text-base lg:text-lg text-gray-200 mb-6 lg:mb-8">
-              {brief}
-            </p>
+            {facts ? (
+              <KeyFacts facts={facts} />
+            ) : (
+              <>
+                <p className="text-base lg:text-lg text-gray-200 mb-6 lg:mb-8">
+                  {brief}
+                </p>
 
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-4 mb-6">
-              {heroBadges.map((badge, index) => {
-                const BadgeIcon =
-                  defaultBadgeIcons[index % defaultBadgeIcons.length];
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-4 mb-6">
+                  {heroBadges.map((badge, index) => {
+                    const BadgeIcon =
+                      defaultBadgeIcons[index % defaultBadgeIcons.length];
 
-                return (
-                  <InfoIcon
-                    key={badge.title}
-                    description={badge.description}
-                    icon={<BadgeIcon className="h-5 w-5 lg:h-6 lg:w-6" />}
-                    title={badge.title}
-                  />
-                );
-              })}
-            </div>
+                    return (
+                      <InfoIcon
+                        key={badge.title}
+                        description={badge.description}
+                        icon={<BadgeIcon className="h-5 w-5 lg:h-6 lg:w-6" />}
+                        title={badge.title}
+                      />
+                    );
+                  })}
+                </div>
+              </>
+            )}
 
             {alternateNames && alternateNames.length > 0 && (
               <div className="mb-6">

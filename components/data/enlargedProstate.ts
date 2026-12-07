@@ -240,7 +240,7 @@ export const enlargedProstateSurgery: MedicalCondition = {
     {
       title: "Expert Urologists",
       description:
-        "Our skilled urologists have years of experience treating BPH with personalized care.",
+        "Our urologists treat BPH with personalized care.",
     },
     {
       title: "Advanced Diagnostic Tools",

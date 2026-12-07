@@ -66,6 +66,16 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Hidden until the team can publish doctor names and confirmed hospital
+      // figures. Delete these two lines to bring the pages back.
+      { source: "/doctors", destination: "/", permanent: false },
+      { source: "/for-hospital", destination: "/", permanent: false },
+      // Spelling fix; 301 as the change document asks.
+      {
+        source: "/treatment/umbillical-hernia-surgery",
+        destination: "/treatment/umbilical-hernia-surgery",
+        statusCode: 301,
+      },
       // Tier 1 — the 13 curated city URLs, most specific first.
       ...cityTreatmentRedirects,
 

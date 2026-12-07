@@ -215,9 +215,9 @@ export const fissureTreatment: MedicalCondition = {
       {
         name: "Laser Fissure Surgery",
         description:
-          "A painless procedure using laser energy to clean the fissure area and promote healing.",
+          "A procedure using laser energy to clean the fissure area and promote healing.",
         benefits: [
-          "Quick and painless recovery",
+          "Quick recovery",
           "Minimally invasive with no stitches",
           "Outpatient procedure",
           "No risk of incontinence",

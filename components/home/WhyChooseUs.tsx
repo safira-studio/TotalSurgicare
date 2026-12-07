@@ -1,31 +1,8 @@
 import React from "react";
-import { NumberTicker } from "@/components/ui/number-ticker";
+import ConfirmedStats from "./ConfirmedStats";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
-
-const StatItem = ({
-  value,
-  label,
-  description,
-  color = "text-black",
-}: {
-  value: React.ReactNode;
-  label: string;
-  description: string;
-  color?: string;
-}) => {
-  return (
-    <div className="mt-8 flex flex-col justify-center">
-      <div className="flex items-start gap-1 my-3">
-        <span className={`text-5xl font-bold ${color}`}>{value}</span>
-        <span className={`text-3xl ${color}`}>+</span>
-      </div>
-      <div className="text-sm font-medium">{label}</div>
-      <p className="text-xs text-gray-500 mt-1 max-w-xs">{description}</p>
-    </div>
-  );
-};
 
 const FeatureBadge = ({
   label,
@@ -91,58 +68,10 @@ const WhyChooseUs = () => {
           </div>
 
           {/* Right side */}
-          <div className="w-full lg:w-1/2 grid grid-cols-2 gap-4 p-8">
-            <StatItem
-              color="text-clinic-dark"
-              description="We have been working since 2012, improving the quality every day."
-              label="Years of experience"
-              value={
-                <NumberTicker
-                  className="text-5xl font-semibold text-clinic-dark"
-                  decimalPlaces={0}
-                  value={10}
-                />
-              }
-            />
-
-            <StatItem
-              color="text-clinic-dark"
-              description="From family medicine to cardiology and laboratory diagnostics."
-              label="Areas of medicine"
-              value={
-                <NumberTicker
-                  className="text-5xl font-semibold text-clinic-dark"
-                  decimalPlaces={0}
-                  value={15}
-                />
-              }
-            />
-
-            <StatItem
-              color="text-clinic-dark"
-              description="According to internal surveys over the past year."
-              label="Satisfied patients"
-              value={
-                <NumberTicker
-                  className="text-5xl font-semibold text-clinic-dark"
-                  decimalPlaces={0}
-                  value={95}
-                />
-              }
-            />
-
-            <StatItem
-              color="text-clinic-dark"
-              description="Thanks to modern equipment and experienced specialists."
-              label="Diagnostic accuracy"
-              value={
-                <NumberTicker
-                  className="text-5xl font-semibold text-clinic-dark"
-                  decimalPlaces={0}
-                  value={98}
-                />
-              }
-            />
+          <div className="w-full lg:w-1/2 flex items-center p-8">
+            <div className="w-full">
+              <ConfirmedStats />
+            </div>
           </div>
         </div>
       </div>

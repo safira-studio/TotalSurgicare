@@ -7,7 +7,7 @@ export const pilonidalSinusTreatment: MedicalCondition = {
   overview: {
     title: "Pilonidal Sinus Treatment – Permanent Cure with Laser Surgery",
     brief:
-      "Pilonidal sinus is a small tunnel or cyst in the skin, usually near the tailbone, that may become infected and filled with pus. Our advanced laser surgery offers a quick, painless, and permanent solution with minimal downtime.",
+      "Pilonidal sinus is a small tunnel or cyst in the skin, usually near the tailbone, that may become infected and filled with pus. Our advanced laser surgery offers a quick and permanent solution with minimal downtime.",
     alternateNames: [
       { language: "Hindi", name: "पाइलोनिडल साइनस" },
       { language: "Marathi", name: "पायलोनिडल सिस्ट" }, // Pilonidal cyst (पायलोनिडल सिस्ट)
@@ -214,7 +214,7 @@ export const pilonidalSinusTreatment: MedicalCondition = {
         description:
           "Minimally invasive laser treatment to remove infected tissue and seal sinus tracts",
         benefits: [
-          "Bloodless and painless procedure",
+          "Minimally invasive procedure",
           "Quick recovery and minimal scarring",
           "Outpatient surgery",
         ],

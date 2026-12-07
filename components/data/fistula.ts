@@ -221,7 +221,7 @@ export const fistulaTreatment: MedicalCondition = {
         description:
           "Minimally invasive technique using laser energy to seal the fistula tract with minimal damage to surrounding tissues.",
         benefits: [
-          "Painless and bloodless procedure",
+          "Minimally invasive procedure",
           "Quick recovery with minimal downtime",
           "Preserves sphincter function",
           "Outpatient procedure",
@@ -290,12 +290,12 @@ export const fistulaTreatment: MedicalCondition = {
     {
       title: "Expert Laser Surgery by Proctology Specialists",
       description:
-        "We use state-of-the-art laser technology to treat fistulas safely and effectively with minimal pain, scarring, or downtime. Most patients return home the same day.",
+        "We use state-of-the-art laser technology to treat fistulas safely and effectively with minimal pain, scarring, or downtime.",
     },
     {
       title: "FREE Consultation with Experienced Surgeons",
       description:
-        "Book a no-cost consultation with our expert team to evaluate your condition and explore the best treatment options tailored to your needs.",
+        "Book a no-cost consultation with our expert team to evaluate your condition and explore treatment options tailored to your needs.",
     },
   ],
 };

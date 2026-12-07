@@ -5,24 +5,18 @@ export const staplerCircumcisionPune: MedicalCondition = {
   slug: "stapler-circumcision",
   name: "Stapler Circumcision",
   overview: {
-    title: "Best Stapler Circumcision in Pune – Stitchless ZSR Surgery",
+    title: "Stapler Circumcision in Pune – ZSR Stapler Surgery",
     brief:
-      "Looking for painless, stitchless circumcision in Pune? Total Surgicare uses the advanced ZSR stapler technique at our Wanowarie clinic — a bloodless, suture-free procedure that takes under 15 minutes and lets most patients return to normal activity within 2–3 days.",
+      "Stapler and laser circumcision in Pune. Surgery takes 10–15 minutes and recovery is about 1 week.",
     alternateNames: [
       { language: "Hindi", name: "सुन्नत / खतना" },
       { language: "Marathi", name: "सुंता" },
-    ],
-    badges: [
-      { title: "No Stitches", description: "Stapler technique eliminates the need for sutures" },
-      { title: "Bloodless Procedure", description: "Minimal bleeding during and after surgery" },
-      { title: "15-Minute Surgery", description: "Fast, day-care procedure" },
-      { title: "Quick Recovery", description: "Back to routine activity in 2–3 days" },
     ],
   },
   aboutCondition: {
     title: "What is Stapler Circumcision?",
     description:
-      "Stapler circumcision is a modern surgical technique that removes the foreskin using a specialized circular stapling device instead of traditional cutting and stitching. The ZSR stapler simultaneously cuts and seals the tissue, resulting in a cleaner, faster, and virtually bloodless procedure compared to conventional circumcision.",
+      "Stapler circumcision is a modern surgical technique that removes the foreskin using a specialized circular stapling device instead of traditional cutting and stitching. The ZSR stapler simultaneously cuts and seals the tissue.",
   },
   causes: [
     { title: "Phimosis", description: "Tight foreskin that cannot be retracted normally", icon: "alert-circle" },
@@ -71,11 +65,10 @@ export const staplerCircumcisionPune: MedicalCondition = {
       {
         name: "ZSR Stapler Circumcision",
         description:
-          "A circular stapling device removes the foreskin and seals the edges simultaneously — no manual stitching required.",
+          "A circular stapling device removes the foreskin and seals the edges at the same time.",
         benefits: [
-          "Virtually bloodless procedure",
-          "No stitches or dressing changes",
-          "Day-care procedure, home same day",
+          "Minimal bleeding",
+          "Home the same day (cash) or 1-day stay (cashless)",
           "Minimal post-op pain",
         ],
         recoveryTime: "2–3 days",
@@ -109,49 +102,19 @@ export const staplerCircumcisionPune: MedicalCondition = {
   whyChooseUs: [
     {
       title: "Advanced ZSR Stapler Technique",
-      description: "Stitchless, bloodless surgery completed in 15 minutes, with same-day discharge.",
+      description: "Stapler or laser circumcision, with surgery taking 10–15 minutes.",
     },
     {
       title: "FREE Consultation with Experienced Surgeons",
-      description: "Our urologists and surgeons have years of experience in stapler and laser circumcision.",
+      description: "Our urologists and surgeons perform both stapler and laser circumcision.",
     },
     {
       title: "Quick, Comfortable Recovery",
-      description: "Most patients resume routine activity within 2–3 days.",
+      description: "Recovery takes about 1 week.",
     },
     {
       title: "End-to-End Insurance Assistance",
       description: "We manage paperwork and claims so you can focus on recovery.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get stapler circumcision in Pune?",
-      answer:
-        "Total Surgicare's clinic is located in Wanowarie, Pune, at Kimaya Clinic, One Place, 501 B, 5th Floor. We serve patients from across Pune including Kondhwa, Camp, Hadapsar, and Fatima Nagar.",
-    },
-    {
-      question: "Is stapler circumcision painful?",
-      answer:
-        "No. The ZSR stapler technique is performed under local anesthesia and is largely painless during the procedure, with only mild discomfort during recovery, managed with medication.",
-    },
-    {
-      question: "How long does recovery take after circumcision?",
-      answer:
-        "Most patients recover within 2–3 days with the stapler method, compared to 7–10 days for conventional surgery.",
-    },
-    {
-      question: "Is stapler circumcision safe for diabetic patients?",
-      answer:
-        "Yes, with proper pre-surgical evaluation. Our surgeons assess blood sugar control before recommending the procedure.",
-    },
-    {
-      question: "Does Total Surgicare offer EMI or insurance support for circumcision in Pune?",
-      answer: "Yes, we offer 0% interest EMI options and assist with insurance claims and paperwork.",
-    },
-    {
-      question: "How much does stapler circumcision cost in Pune?",
-      answer: "Cost depends on age, technique, and anesthesia required. Book a free consultation for an accurate quote.",
     },
   ],
 };

@@ -5,7 +5,7 @@ export const kidneyStoneTreatmentMumbai: MedicalCondition = {
   slug: "kidney-stone-treatment-rirspcnlursl",
   name: "Kidney Stone",
   overview: {
-    title: "Best Kidney Stone Treatment in Mumbai with RIRS, PCNL and URSL",
+    title: "Kidney Stone Treatment in Mumbai with RIRS, PCNL and URSL",
     brief:
       "Looking for kidney stone treatment in Mumbai? Total Surgicare provides advanced treatment options including RIRS, PCNL, and URSL for kidney and urinary tract stones. These minimally invasive procedures are selected based on factors such as the stone's size, location, number, and the patient's overall health.",
     alternateNames: [
@@ -13,24 +13,6 @@ export const kidneyStoneTreatmentMumbai: MedicalCondition = {
       { language: "Also called", name: "Laser Stone Treatment" },
       { language: "Marathi", name: "मूत्रपिंडातील खडे" },
       { language: "Hindi", name: "गुर्दे की पथरी" },
-    ],
-    badges: [
-      {
-        title: "Advanced Stone Treatment",
-        description: "Modern endoscopic and laser-based procedures",
-      },
-      {
-        title: "RIRS",
-        description: "Suitable for selected kidney stones",
-      },
-      {
-        title: "PCNL",
-        description: "Used for larger or complex stones",
-      },
-      {
-        title: "URSL",
-        description: "Used for stones located in the ureter",
-      },
     ],
   },
   aboutCondition: {
@@ -315,38 +297,6 @@ export const kidneyStoneTreatmentMumbai: MedicalCondition = {
     {
       title: "Complete Follow-Up Care",
       description: "Support for recovery and prevention of recurrence.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get kidney stone treatment in Mumbai?",
-      answer:
-        "Total Surgicare provides kidney stone evaluation and treatments including RIRS, PCNL and URSL in Mumbai.",
-    },
-    {
-      question: "Which is better, RIRS, PCNL or URSL?",
-      answer:
-        "The appropriate treatment depends mainly on the stone's size, location and complexity. Your urologist will recommend the most suitable procedure after imaging.",
-    },
-    {
-      question: "Can kidney stones pass without surgery?",
-      answer:
-        "Small stones may sometimes pass naturally. Larger stones, obstructing stones, infected stones or stones causing persistent symptoms may require intervention.",
-    },
-    {
-      question: "Is laser kidney stone treatment painful?",
-      answer:
-        "The procedure is performed using anaesthesia. Some discomfort may occur during recovery, depending on the procedure and individual patient factors.",
-    },
-    {
-      question: "How can I prevent kidney stones?",
-      answer:
-        "Adequate hydration, a balanced diet and following stone-specific dietary recommendations can help reduce recurrence risk.",
-    },
-    {
-      question: "How do I book kidney stone treatment in Mumbai?",
-      answer:
-        "Contact Total Surgicare to schedule a consultation with the urology team.",
     },
   ],
 };

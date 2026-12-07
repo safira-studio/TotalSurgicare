@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { MessageCircle, Phone, Mail, X, IndianRupee } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
@@ -7,9 +8,42 @@ const RAZORPAY_PAYMENT_LINK = "https://rzp.io/rzp/f8o475j";
 
 const ChatWidget = () => {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  // The staff apps are not a sales surface.
+  const isStaffPage = /^\/(prescription|referral|opd-prescribing)/.test(
+    pathname ?? ""
+  );
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end space-y-2">
+    <>
+      {!isStaffPage && (
+        <>
+          {/* Spacer so the bar never covers the end of the footer. */}
+          <div aria-hidden="true" className="h-14 sm:hidden" />
+          <nav
+            aria-label="Contact us"
+            className="fixed inset-x-0 bottom-0 z-40 grid h-14 grid-cols-2 text-sm font-semibold text-white sm:hidden"
+          >
+            <a
+              className="flex items-center justify-center gap-2 bg-clinic-dark"
+              href={`tel:${siteConfig.contact.phone.primary}`}
+            >
+              <Phone aria-hidden="true" className="h-4 w-4" />
+              Call
+            </a>
+            <a
+              className="flex items-center justify-center gap-2 bg-green-700"
+              href={siteConfig.contact.whatsappUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <MessageCircle aria-hidden="true" className="h-4 w-4" />
+              WhatsApp
+            </a>
+          </nav>
+        </>
+      )}
+    <div className="fixed bottom-20 right-4 z-50 flex flex-col items-end space-y-2 sm:bottom-6 sm:right-6">
       {/* Razorpay Payment Button - Always Visible */}
       <a
         className="bg-gradient-to-r from-clinic-primary to-teal-500 text-white p-4 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
@@ -26,7 +60,8 @@ const ChatWidget = () => {
         <>
           <a
             className="bg-green-500 text-white p-3 rounded-full shadow-md hover:bg-green-600 transition"
-            href={`https://wa.me/${siteConfig.contact.phone.primary}`}
+            aria-label="WhatsApp"
+            href={siteConfig.contact.whatsappUrl}
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -42,6 +77,7 @@ const ChatWidget = () => {
 
           <a
             className="bg-blue-500 text-white p-3 rounded-full shadow-md hover:bg-blue-600 transition"
+            aria-label="Call"
             href={`tel:${siteConfig.contact.phone.primary}`}
           >
             <Phone className="w-5 h-5" />
@@ -49,6 +85,7 @@ const ChatWidget = () => {
 
           <a
             className="bg-red-500 text-white p-3 rounded-full shadow-md hover:bg-red-600 transition"
+            aria-label="Email"
             href={`mailto:${siteConfig.contact.email.primary}`}
           >
             <Mail className="w-5 h-5" />
@@ -58,7 +95,7 @@ const ChatWidget = () => {
 
       <button
         aria-label="contact options"
-        className="bg-clinic-secondaryDark text-white p-4 rounded-full shadow-lg hover:bg-gray-800 hover:scale-105 transition-all duration-200 transform active:scale-95"
+        className="hidden sm:block bg-clinic-secondaryDark text-white p-4 rounded-full shadow-lg hover:bg-gray-800 hover:scale-105 transition-all duration-200 transform active:scale-95"
         onClick={() => setOpen(!open)}
       >
         <div
@@ -73,6 +110,7 @@ const ChatWidget = () => {
         </div>
       </button>
     </div>
+    </>
   );
 };
 

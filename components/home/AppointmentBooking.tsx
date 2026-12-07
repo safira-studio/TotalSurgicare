@@ -36,7 +36,7 @@ const AppointmentBooking = () => {
                           Flexible Scheduling
                         </h4>
                         <p className="text-sm text-white/80">
-                          Choose appointment times that work best for your
+                          Choose appointment times that suit your
                           schedule.
                         </p>
                       </div>
@@ -70,19 +70,25 @@ const AppointmentBooking = () => {
                   </div>
 
                   <div className="mt-12 pt-6 border-t border-white/20">
-                    <p className="font-medium mb-2">Need urgent help?</p>
-                    <p className="text-sm">
-                      Call our emergency line:{" "}
-                      <span className="font-semibold">
-                        {" "}
-                        {siteConfig.contact.phone.primary}
-                      </span>
+                    <p className="font-medium mb-2">
+                      Talk to our doctor:{" "}
+                      <a
+                        className="font-semibold underline"
+                        href={`tel:${siteConfig.contact.phone.primary}`}
+                      >
+                        +91 96655 51711
+                      </a>{" "}
+                      (until 8 pm)
                     </p>
-                    <ul className="space-y-2 text-2xl font-extrabold pt-4 text-white/90">
-                      <li className="font-semibold">💰 Budget Friendly</li>
-                      <li className="font-semibold">
-                        🪙 EMI Option Available at 0% Interest
-                      </li>
+                    <p className="text-sm">
+                      In a medical emergency, go to the nearest hospital or
+                      call 108.
+                    </p>
+                    <ul className="space-y-2 text-lg font-semibold pt-4 text-white">
+                      <li>Cashless mediclaim</li>
+                      <li>EMI available at selected hospitals</li>
+                      <li>Pick &amp; drop</li>
+                      <li>Free doctor call</li>
                     </ul>
                   </div>
                 </div>

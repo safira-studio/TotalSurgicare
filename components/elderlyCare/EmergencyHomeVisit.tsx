@@ -113,16 +113,6 @@ const EmergencyHomeVisit = () => {
                 Emergency: {siteConfig.contact.phone.primary}
               </Button>
             </Link>
-            <Link href={`tel:${siteConfig.contact.phone.secondary}`}>
-              <Button
-                aria-label="Alternative Emergency Call"
-                className="bg-orange-600 hover:bg-orange-700 text-white px-8 py-6 text-lg"
-                size="lg"
-                variant="outline"
-              >
-                Alt: {siteConfig.contact.phone.secondary}
-              </Button>
-            </Link>
           </div>
         </div>
 

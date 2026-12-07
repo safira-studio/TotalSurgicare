@@ -205,7 +205,7 @@ export const cataract: MedicalCondition = {
     },
     {
       title: "Comprehensive Eye Care",
-      description: "Pre- and post-operative care for best outcomes.",
+      description: "Pre- and post-operative care for good outcomes.",
     },
     {
       title: "Patient-Centered Approach",

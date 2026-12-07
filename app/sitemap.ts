@@ -18,9 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/terms-conditions',
         '/elderly-care',
         '/orthopaedic',
-        '/doctors',
         '/blog',
-        '/for-hospital',
         '/pune',
         '/mumbai',
     ].map((route) => ({

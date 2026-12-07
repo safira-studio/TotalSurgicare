@@ -5,24 +5,18 @@ export const gallBladderSurgeryPune: MedicalCondition = {
   slug: "gall-bladder-surgery",
   name: "Gall Bladder",
   overview: {
-    title: "Best Gall Bladder Surgery in Pune – Laparoscopic Cholecystectomy",
+    title: "Gall Bladder Surgery in Pune – Laparoscopic Cholecystectomy",
     brief:
-      "Need gall bladder surgery in Pune? Total Surgicare's Wanowarie clinic specializes in laparoscopic cholecystectomy — the safe, minimally invasive removal of a diseased gallbladder — performed by experienced surgeons with fast, comfortable recovery.",
+      "Need gall bladder surgery in Pune? Total Surgicare's Wanowarie clinic specializes in laparoscopic cholecystectomy, the safe, minimally invasive removal of a diseased gallbladder, performed by experienced surgeons with fast, comfortable recovery.",
     alternateNames: [
       { language: "Hindi", name: "पित्ताशय की सर्जरी" },
       { language: "Marathi", name: "पित्ताशयाची शस्त्रक्रिया" },
-    ],
-    badges: [
-      { title: "Keyhole Surgery", description: "Small incisions, minimal scarring" },
-      { title: "Advanced Laparoscopic Tech", description: "Camera-guided precision" },
-      { title: "Expert Surgeons", description: "Specialized in hepatobiliary surgery" },
-      { title: "Fast Recovery", description: "Normal diet and routine within a week" },
     ],
   },
   aboutCondition: {
     title: "What is Gall Bladder Surgery?",
     description:
-      "Gall bladder surgery, or cholecystectomy, is the surgical removal of the gallbladder — a small organ that stores bile for digestion. It's most commonly performed to treat gallstones, gallbladder inflammation, or polyps, and the body functions normally afterward without it.",
+      "Gall bladder surgery, or cholecystectomy, is the surgical removal of the gallbladder, a small organ that stores bile for digestion. It's most commonly performed to treat gallstones, gallbladder inflammation, or polyps, and the body functions normally afterward without it.",
   },
   foodTriggers: [
     { name: "Fried and Greasy Foods", description: "Can trigger painful gallbladder attacks", bgColor: "bg-orange-100" },
@@ -137,41 +131,12 @@ export const gallBladderSurgeryPune: MedicalCondition = {
     },
     {
       title: "FREE Consultation with Experienced Surgeons",
-      description: "8–15 years of hepatobiliary surgery experience.",
+      description: "Consultation with our surgical team.",
     },
     { title: "Quick Recovery", description: "Most patients return to normal diet and routine within a week." },
     {
       title: "End-to-End Insurance Assistance",
       description: "We manage claims and paperwork for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get gall bladder surgery in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers laparoscopic and SILS gall bladder surgery, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Can I live a normal life without a gallbladder?",
-      answer:
-        "Yes. The liver continues to produce bile directly to the intestine, and most patients adjust to normal digestion within a few weeks after surgery.",
-    },
-    {
-      question: "How long does gall bladder surgery take?",
-      answer: "Laparoscopic cholecystectomy typically takes 45 minutes to an hour, with most patients going home the same or next day.",
-    },
-    {
-      question: "Is gall bladder surgery covered by insurance in Pune?",
-      answer: "Yes, we assist with cashless and reimbursement claims across major insurers, and offer 0% interest EMI options.",
-    },
-    {
-      question: "What is the difference between gallstone surgery and gall bladder surgery?",
-      answer:
-        "Gallstone surgery refers to removing the stones by removing the gallbladder; gall bladder surgery is the broader procedure itself, which may also address inflammation, polyps, or other gallbladder conditions beyond just stones.",
-    },
-    {
-      question: "How do I book a consultation for gall bladder surgery in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our surgical team.",
     },
   ],
 };

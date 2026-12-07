@@ -31,12 +31,6 @@ export const Navbar = () => {
   // difference is the Book Appointment CTA they add on the right.
   const isCityPage =
     pathname?.startsWith("/pune") || pathname?.startsWith("/mumbai");
-  // On the hospital page the audience flips: the same slot sends visitors back
-  // to the patient-facing home page.
-  const isHospitalPage = pathname?.startsWith("/for-hospital");
-  const audienceLink = isHospitalPage
-    ? { href: "/", label: "For User" }
-    : { href: "/for-hospital", label: "For Hospital" };
   const navItems = siteConfig.navItems;
 
   const handleMobileSectionToggle = (title: string) => {
@@ -78,17 +72,6 @@ export const Navbar = () => {
 
         <NavbarItem className="flex">
           <CitySelect />
-        </NavbarItem>
-
-        <NavbarItem className="flex">
-          <NextLink href={audienceLink.href}>
-            <Button
-              aria-label={audienceLink.label}
-              className="rounded-full border-2 border-clinic-accent bg-transparent text-clinic-accent hover:bg-clinic-accent hover:text-white px-2 sm:px-5 h-9 text-xs sm:text-sm font-medium whitespace-nowrap"
-            >
-              {audienceLink.label}
-            </Button>
-          </NextLink>
         </NavbarItem>
       </NavbarContent>
 

@@ -18,7 +18,7 @@ export const mumbaiConfig: CityConfig = {
   meta: {
     title: `${PAGE_TITLE} | Total Surgicare`,
     description:
-      "Advanced surgical care in Mumbai from experienced specialists — general, laparoscopic and minimally invasive surgery, diagnostics and post-op care.",
+      "Advanced surgical care in Mumbai from experienced specialists: general, laparoscopic and minimally invasive surgery, diagnostics and post-op care.",
     keywords: "Multispeciality Surgical Care in Mumbai",
   },
 
@@ -34,7 +34,7 @@ export const mumbaiConfig: CityConfig = {
       slug: "stapler-circumcision",
       name: "Circumcision",
       description:
-        "Advanced ZSR stapler surgery for painless and quick recovery.",
+        "Advanced ZSR stapler surgery for quick recovery.",
       icon: Activity,
       colorClass: "bg-gradient-to-br from-blue-100 to-indigo-100",
       iconBgClass: "bg-white border-blue-50 group-hover:bg-blue-600",
@@ -87,7 +87,7 @@ export const mumbaiConfig: CityConfig = {
   ],
 
   whyChooseUsIntro:
-    "Four reasons patients across Mumbai trust us with their surgery — from the first consultation right through to recovery.",
+    "Four reasons patients across Mumbai trust us with their surgery, from the first consultation right through to recovery.",
 
   testimonialsIntro:
     "Read genuine feedback from patients who trusted Total Surgicare for advanced surgical treatment, compassionate care, and successful recovery across multiple specialties in Mumbai.",
@@ -195,7 +195,7 @@ export const mumbaiConfig: CityConfig = {
   faqs: [
     {
       question:
-        "What makes Total Surgicare one of the best providers of multispeciality surgical care in Mumbai?",
+        "Why choose Total Surgicare for surgery in Mumbai?",
       answer:
         "Total Surgicare offers advanced surgical treatments, experienced specialists, modern operation theatres, and personalized patient care for various medical conditions.",
     },
@@ -221,7 +221,7 @@ export const mumbaiConfig: CityConfig = {
     },
     {
       question: "Are EMI facilities available?",
-      answer: "Yes. We offer convenient EMI options on selected treatments.",
+      answer: "EMI is available at selected hospitals in Pune and Mumbai.",
     },
     {
       question: "Do you accept medical insurance?",

@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/accordion";
 import { Card } from "@/components/ui/card";
 import { siteConfig } from "@/config/site";
+import { CASHLESS_ANSWER } from "@/components/data/keyFacts";
 import Link from "next/link";
 
 export interface FAQItem {
@@ -31,50 +32,18 @@ const FAQSection = ({
   faqs: faqsProp,
 }: FAQSectionProps) => {
   const defaultFaqs: FAQItem[] = [
+    { question: "Do you help with cashless mediclaim?", answer: CASHLESS_ANSWER },
     {
-      question: "What insurance plans do you accept?",
-      answer:
-        "We accept most major insurance plans, including Total Surgicare, Blue Cross Blue Shield, Aetna, Cigna, and United Healthcare. Please contact our office to verify if we accept your specific insurance plan.",
+      question: "How soon will you call me back?",
+      answer: "Within 2 hours. We make calls until 8 pm.",
     },
-    {
-      question: "How do I schedule an appointment?",
-      answer:
-        "You can schedule an appointment by calling our office during business hours, using our online appointment booking system on our website, or using our patient portal if you&apos;re an existing patient.",
-    },
-    {
-      question: "What should I bring to my first appointment?",
-      answer:
-        "Please bring your photo ID, insurance card, a list of current medications, medical records if available, and any relevant imaging or test results. It's also helpful to arrive 15 minutes early to complete paperwork.",
-    },
-    {
-      question: "Do you offer telehealth services?",
-      answer:
-        "Yes, we offer telehealth appointments for certain types of visits. Please call our office to determine if your medical concern is appropriate for a telehealth consultation.",
-    },
-    {
-      question: "What are your office hours?",
-      answer:
-        "Our regular office hours are Monday through Friday from 8:00 AM to 5:00 PM. We also offer limited weekend hours for urgent care needs on Saturdays from 9:00 AM to 1:00 PM.",
-    },
-    {
-      question: "How do I get prescription refills?",
-      answer:
-        "The fastest way to request prescription refills is through our patient portal. Alternatively, you can contact your pharmacy and ask them to send us a refill request. Please allow 48-72 hours for processing.",
-    },
+    { question: "Is the first call with a doctor?", answer: "Yes." },
+    { question: "Can I ask for a male doctor?", answer: "Yes." },
+    { question: "Do you arrange pick and drop?", answer: "Yes." },
+    { question: "Is a private room extra?", answer: "Yes." },
   ];
 
   const faqs = faqsProp ?? defaultFaqs;
-
-  const emergencyContacts = [
-    {
-      label: "Emergency Services",
-      value: `${siteConfig.contact.phone.primary}`,
-    },
-    {
-      label: "Main Clinic Number",
-      value: `${siteConfig.contact.phone.primary}`,
-    },
-  ];
 
   return (
     <div className="w-full py-12 mb-6 ">
@@ -124,29 +93,23 @@ const FAQSection = ({
               </p>
 
               <div className="space-y-4">
-                <h4 className="text-lg font-medium">Emergency Contacts</h4>
-                <div className="space-y-2">
-                  {emergencyContacts.map((contact, index) => (
-                    <div
-                      key={index}
-                      className="flex justify-between items-center"
-                    >
-                      <span className="text-white/80">{contact.label}:</span>
-                      <Link
-                        href={`tel:${contact.value}`}
-                        className="font-semibold"
-                      >
-                        {contact.value}
-                      </Link>
-                    </div>
-                  ))}
-                </div>
+                <h4 className="text-lg font-medium">Talk to our doctor</h4>
+                <a
+                  className="block font-semibold underline"
+                  href={`tel:${siteConfig.contact.phone.primary}`}
+                >
+                  +91 96655 51711 (until 8 pm)
+                </a>
+                <p className="text-sm text-white/80">
+                  In a medical emergency, go to the nearest hospital or call
+                  108.
+                </p>
 
                 <div className="pt-4 mt-4 border-t border-white/20">
                   <h4 className="text-lg font-medium mb-2">Email Support</h4>
                   <Link
                     className="text-white underline hover:no-underline"
-                    href="mailto:info@totalsurgicare.com"
+                    href={`mailto:${siteConfig.contact.email.primary}`}
                   >
                     {siteConfig.contact.email.primary}
                   </Link>

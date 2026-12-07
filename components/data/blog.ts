@@ -194,7 +194,7 @@ export const blogPosts: BlogPost[] = [
     slug: "stapler-circumcision-what-to-expect",
     title: "Stapler circumcision: what to expect before, during and after",
     excerpt:
-      "A plain guide to the stitch-free circumcision procedure, from the consultation to the first week of recovery.",
+      "A plain guide to stapler circumcision, from the consultation to the first week of recovery.",
     category: "Urology",
     date: "2026-09-05",
     art: "shield",
@@ -203,7 +203,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Why people choose it",
         paragraphs: [
-          "Circumcision is advised for tight foreskin (phimosis), repeated infections, or when a person simply chooses it. The stapler technique uses a disposable device that cuts and seals the skin in one step, so there are no stitches to remove.",
+          "Circumcision is advised for tight foreskin (phimosis), repeated infections, or when a person simply chooses it. The stapler technique uses a disposable device that cuts and seals the skin in one step.",
         ],
       },
       {
@@ -215,7 +215,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The procedure",
         paragraphs: [
-          "It is done under local anaesthesia and usually takes around fifteen to thirty minutes. The device is fitted, the skin is sealed and trimmed, and a light dressing is applied. Most patients go home the same day.",
+          "It is done under local anaesthesia and usually takes 10 to 15 minutes. The device is fitted, the skin is sealed and trimmed, and a light dressing is applied. Cash patients go home the same day; cashless patients stay one day.",
         ],
       },
       {
@@ -240,10 +240,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     kind: "video",
-    slug: "upgrade-to-stitchless-circumcision",
-    title: "Upgrade to stitchless circumcision",
+    slug: "stapler-circumcision-video",
+    title: "Stapler circumcision explained",
     excerpt:
-      "A safer, faster and more comfortable choice: no stitches, quicker recovery and less swelling.",
+      "A short video on circumcision with the stapler technique.",
     category: "Surgery",
     date: "2026-06-05",
     videoUrl: "https://www.facebook.com/TotalSurgicare/videos/1689671691647697",

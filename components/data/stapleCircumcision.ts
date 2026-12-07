@@ -3,9 +3,9 @@ import { MedicalCondition } from "@/types";
 export const staplerCircumcision: MedicalCondition = {
   id: "11",
   slug: "stapler-circumcision",
-  name: "Stapler Circumcision",
+  name: "Stapler & Laser Circumcision",
   overview: {
-    title: "Stapler Circumcision Treatment",
+    title: "Stapler & Laser Circumcision",
     brief:
       "Stapler circumcision is a modern surgical procedure offering faster healing and minimal pain compared to traditional circumcision methods.",
     alternateNames: [
@@ -160,7 +160,19 @@ export const staplerCircumcision: MedicalCondition = {
           "Reduced operative time",
           "Faster recovery",
         ],
-        recoveryTime: "3 days",
+        recoveryTime: "About 1 week",
+        anesthesia: "Local or general anesthesia",
+      },
+      {
+        name: "Laser Circumcision",
+        description:
+          "Laser technology is used to cut and seal tissue during circumcision.",
+        benefits: [
+          "Precise tissue cutting",
+          "Controlled bleeding",
+          "Minimally invasive approach",
+        ],
+        recoveryTime: "About 1 week",
         anesthesia: "Local or general anesthesia",
       },
     ],

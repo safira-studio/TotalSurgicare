@@ -6,7 +6,7 @@ export const mumbaiMetadataMap: Record<
   "stapler-circumcision": {
     title: "Total Surgicare: Stapler Circumcision in Mumbai",
     description:
-      "Painless stapler circumcision in Mumbai using advanced ZSR stapler surgery, performed by highly trained doctors with quick recovery.",
+      "Stapler circumcision in Mumbai using advanced ZSR stapler surgery, performed by highly trained doctors with quick recovery.",
     keywords: "Stapler Circumcision in Mumbai",
   },
   "gallstone-surgery": {
@@ -18,14 +18,14 @@ export const mumbaiMetadataMap: Record<
   "kidney-stone-treatment-rirspcnlursl": {
     title: "Total Surgicare: Kidney Stone Treatment in Mumbai",
     description:
-      "Book an appointment for kidney stone treatment in Mumbai using the latest RIRS, PCNL & URSL techniques for quick, painless recovery.",
+      "Book an appointment for kidney stone treatment in Mumbai using the latest RIRS, PCNL & URSL techniques for quick recovery.",
     keywords: "Kidney Stone Treatment in Mumbai",
   },
   "piles-treatment": {
-    title: "Total Surgicare: Best Piles Treatment in Mumbai",
+    title: "Total Surgicare: Piles Treatment in Mumbai",
     description:
-      "Book the best piles treatment in Mumbai using painless laser surgery with quick recovery and expert doctors at Total Surgicare.",
-    keywords: "Best Piles Treatment in Mumbai",
+      "Book piles treatment in Mumbai using laser surgery with quick recovery and expert doctors at Total Surgicare.",
+    keywords: "Piles Treatment in Mumbai",
   },
   "fissure-treatment": {
     title: "Total Surgicare: Fissure Treatment in Mumbai",

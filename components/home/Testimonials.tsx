@@ -1,11 +1,7 @@
 import { ExternalLink } from "lucide-react";
 
 import ReviewCard from "@/components/reviews/ReviewCard";
-import { Marquee } from "@/components/ui/marquee";
 import { GOOGLE_REVIEWS_URL, googleReviews } from "@/components/data/reviews";
-
-const firstRow = googleReviews.slice(0, 5);
-const secondRow = googleReviews.slice(5);
 
 export function TestimonialMarquee() {
   return (
@@ -28,26 +24,11 @@ export function TestimonialMarquee() {
           <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
         </a>
       </div>
-      <Marquee pauseOnHover className="[--duration:60s]">
-        {firstRow.map((review) => (
-          <ReviewCard
-            key={review.author}
-            className="w-80 shadow-md"
-            review={review}
-          />
+      <div className="container mx-auto grid grid-cols-1 gap-6 px-4 md:grid-cols-2 lg:grid-cols-3">
+        {googleReviews.map((review) => (
+          <ReviewCard key={review.author} review={review} />
         ))}
-      </Marquee>
-      <Marquee pauseOnHover reverse className="[--duration:50s]">
-        {secondRow.map((review) => (
-          <ReviewCard
-            key={review.author}
-            className="w-80 shadow-md"
-            review={review}
-          />
-        ))}
-      </Marquee>
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-background" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-1/4 bg-gradient-to-l from-background" />
+      </div>
     </div>
   );
 }

@@ -20,7 +20,7 @@ export const puneConfig: CityConfig = {
   meta: {
     title: `${PAGE_TITLE} | Total Surgicare`,
     description:
-      "Advanced surgical care in Pune from experienced specialists — general, laparoscopic and minimally invasive surgery, diagnostics and post-op care.",
+      "Advanced surgical care in Pune from experienced specialists: general, laparoscopic and minimally invasive surgery, diagnostics and post-op care.",
     keywords: "Multispeciality Surgical Care in Pune",
   },
 
@@ -28,7 +28,7 @@ export const puneConfig: CityConfig = {
     title:
       "Advanced Multispeciality Surgical Care in Pune with Expert Surgeons",
     description:
-      "Advanced surgical treatment from experienced specialists at Total Surgicare, a trusted multispeciality hospital in Pune — general surgery, laparoscopic and minimally invasive procedures, modern diagnostics and complete post-surgical care under one roof.",
+      "Advanced surgical treatment from experienced specialists at Total Surgicare, a trusted multispeciality hospital in Pune. We provide general surgery, laparoscopic and minimally invasive procedures, modern diagnostics and complete post-surgical care under one roof.",
   },
 
   treatments: [
@@ -36,7 +36,7 @@ export const puneConfig: CityConfig = {
       slug: "stapler-circumcision",
       name: "Circumcision",
       description:
-        "Advanced ZSR stapler surgery for painless and quick recovery.",
+        "Advanced ZSR stapler surgery for quick recovery.",
       icon: Activity,
       colorClass: "bg-gradient-to-br from-blue-100 to-indigo-100",
       iconBgClass: "bg-white border-blue-50 group-hover:bg-blue-600",
@@ -81,7 +81,7 @@ export const puneConfig: CityConfig = {
       slug: "lipoma",
       name: "Lipoma",
       description:
-        "Painless surgical removal of lipoma (fatty lumps) with minimal scarring.",
+        "Surgical removal of lipoma (fatty lumps) with minimal scarring.",
       icon: CircleDot,
       colorClass: "bg-gradient-to-br from-cyan-100 to-sky-100",
       iconBgClass: "bg-white border-cyan-50 group-hover:bg-cyan-600",
@@ -98,7 +98,7 @@ export const puneConfig: CityConfig = {
   ],
 
   whyChooseUsIntro:
-    "Four reasons patients across Pune trust us with their surgery — from the first consultation right through to recovery.",
+    "Four reasons patients across Pune trust us with their surgery, from the first consultation right through to recovery.",
 
   testimonialsIntro:
     "Read genuine feedback from patients who trusted Total Surgicare for advanced surgical treatment, compassionate care, and successful recovery across multiple specialties.",
@@ -122,12 +122,12 @@ export const puneConfig: CityConfig = {
   },
 
   locationIntro:
-    "Find us in Wanowrie, Pune — easy to reach, with consultations and surgical care available six days a week.",
+    "Find us in Wanowrie, Pune: easy to reach, with consultations and surgical care available six days a week.",
 
   faqs: [
     {
       question:
-        "What makes Total Surgicare one of the best providers of multispeciality surgical care in Pune?",
+        "Why choose Total Surgicare for surgery in Pune?",
       answer:
         "Total Surgicare offers advanced surgical treatments, experienced specialists, modern operation theatres, and personalized patient care for various medical conditions.",
     },
@@ -153,7 +153,7 @@ export const puneConfig: CityConfig = {
     },
     {
       question: "Are EMI facilities available?",
-      answer: "Yes. We offer convenient EMI options on selected treatments.",
+      answer: "EMI is available at selected hospitals in Pune and Mumbai.",
     },
     {
       question: "Do you accept medical insurance?",

@@ -5,7 +5,7 @@ export const pilesTreatmentMumbai: MedicalCondition = {
   slug: "piles-treatment",
   name: "Piles",
   overview: {
-    title: "Best Piles Treatment in Mumbai with Advanced Laser Surgery",
+    title: "Piles Treatment in Mumbai with Advanced Laser Surgery",
     brief:
       "Looking for piles treatment in Mumbai? Total Surgicare provides comprehensive evaluation and treatment for hemorrhoids using modern techniques, including laser treatment and other minimally invasive surgical options. Our surgical team first assesses the grade of piles, severity of symptoms, duration of the condition, and overall health before recommending a suitable treatment approach.",
     alternateNames: [
@@ -13,24 +13,6 @@ export const pilesTreatmentMumbai: MedicalCondition = {
       { language: "Also called", name: "Bawasir Treatment" },
       { language: "Marathi", name: "मूळव्याध उपचार" },
       { language: "Hindi", name: "बवासीर का इलाज" },
-    ],
-    badges: [
-      {
-        title: "Laser Treatment",
-        description: "Minimally invasive option for selected cases",
-      },
-      {
-        title: "Less Surgical Trauma",
-        description: "Designed to reduce tissue damage",
-      },
-      {
-        title: "Experienced Proctology Team",
-        description: "Specialized care for anorectal conditions",
-      },
-      {
-        title: "Complete Recovery Support",
-        description: "Guidance before and after treatment",
-      },
     ],
   },
   aboutCondition: {
@@ -313,38 +295,6 @@ export const pilesTreatmentMumbai: MedicalCondition = {
     {
       title: "Complete Post-Treatment Care",
       description: "Recovery and lifestyle guidance after treatment.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get piles treatment in Mumbai?",
-      answer:
-        "Total Surgicare provides advanced piles treatment in Mumbai, including laser and surgical options.",
-    },
-    {
-      question: "Can piles be treated without surgery?",
-      answer:
-        "Yes. Early-stage piles may improve with fibre, hydration, lifestyle changes and medication. Surgery may be required for persistent or advanced cases.",
-    },
-    {
-      question: "Is laser piles treatment painful?",
-      answer:
-        "Laser treatment is minimally invasive and is generally associated with less post-operative discomfort than some conventional surgical approaches, although individual recovery varies.",
-    },
-    {
-      question: "How long does piles treatment take?",
-      answer:
-        "Treatment duration depends on the procedure and the severity of the condition.",
-    },
-    {
-      question: "Can piles come back after treatment?",
-      answer:
-        "Recurrence is possible, particularly when constipation, straining and other contributing factors continue. Lifestyle changes can help reduce the risk.",
-    },
-    {
-      question: "How can I book a consultation?",
-      answer:
-        "Contact Total Surgicare to schedule a consultation with the proctology team in Mumbai.",
     },
   ],
 };

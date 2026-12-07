@@ -91,25 +91,9 @@ const Footer = () => {
                 <li>
                   <Link
                     className="text-gray-300 hover:text-white text-sm transition-colors"
-                    href="/doctors"
-                  >
-                    Our Doctors
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    className="text-gray-300 hover:text-white text-sm transition-colors"
                     href="/blog"
                   >
                     Blog
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    className="text-gray-300 hover:text-white text-sm transition-colors"
-                    href="/for-hospital"
-                  >
-                    For Hospitals
                   </Link>
                 </li>
                 <li>
@@ -215,8 +199,6 @@ const Footer = () => {
                   </div>
                   <span className="text-gray-300">
                     {siteConfig.contact.phone.primary}
-                    <br />
-                    {siteConfig.contact.phone.secondary}{" "}
                   </span>
                 </div>
                 <div className="flex items-center space-x-3">

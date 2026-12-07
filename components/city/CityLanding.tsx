@@ -9,6 +9,7 @@ import { SITE_URL, type CityKey } from "@/components/data/cities";
 
 import CityInternalLinks from "./CityInternalLinks";
 import CityLocation from "./CityLocation";
+import CityPrices from "./CityPrices";
 import CityTestimonials from "./CityTestimonials";
 import CityTreatments from "./CityTreatments";
 import CityWhyChooseUs from "./CityWhyChooseUs";
@@ -47,6 +48,7 @@ export default function CityLanding({ cityKey }: { cityKey: CityKey }) {
 
       <Hero description={city.hero.description} title={city.hero.title} />
       <CityTreatments city={city} />
+      <CityPrices city={city} />
       <CityWhyChooseUs city={city} />
       <CityTestimonials city={city} />
 
