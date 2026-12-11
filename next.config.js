@@ -66,10 +66,6 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Hidden until the team can publish doctor names and confirmed hospital
-      // figures. Delete these two lines to bring the pages back.
-      { source: "/doctors", destination: "/", permanent: false },
-      { source: "/for-hospital", destination: "/", permanent: false },
       // Spelling fix; 301 as the change document asks.
       {
         source: "/treatment/umbillical-hernia-surgery",
