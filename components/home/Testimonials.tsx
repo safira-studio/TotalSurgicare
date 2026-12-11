@@ -1,87 +1,7 @@
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Card, CardContent } from "@/components/ui/card";
-import { Marquee } from "@/components/ui/marquee";
+import { ExternalLink } from "lucide-react";
 
-const testimonials = [
-  {
-    content:
-      "The medical team provided exceptional care during my treatment. I felt like I was in safe hands throughout the whole process.",
-    author: "Rahat Sayyed",
-    role: "Patient",
-    rating: 5,
-    image: "/placeholder.svg?height=40&width=40",
-  },
-  {
-    content:
-      "The doctors were professional and attentive to my needs. The clinic facilities are modern and clean.",
-    author: "Akash Patil",
-    role: "Patient",
-    rating: 5,
-    image: "/placeholder.svg?height=40&width=40",
-  },
-  {
-    content:
-      "I've been a patient for 3 years and the quality of care has always been excellent. Highly recommended!",
-    author: "Om Gupta",
-    role: "Patient",
-    rating: 4,
-    image: "/placeholder.svg?height=40&width=40",
-  },
-  {
-    content:
-      "The staff is friendly and the wait times are minimal. I appreciate how efficiently the clinic is run.",
-    author: "Faizan Shaikh",
-    role: "Patient",
-    rating: 5,
-    image: "/placeholder.svg?height=40&width=40",
-  },
-  {
-    content:
-      "My experience with the specialists was outstanding. They took the time to explain everything clearly.",
-    author: "Manisha Deshmukh",
-    role: "Patient",
-    rating: 5,
-    image: "/placeholder.svg?height=40&width=40",
-  },
-];
-
-interface TestimonialProps {
-  content: string;
-  author: string;
-  role?: string;
-  rating?: number;
-  image?: string;
-}
-const TestimonialCard = ({
-  content,
-  author,
-  role,
-  image,
-}: TestimonialProps) => {
-  return (
-    <Card className="h-full bg-white rounded-lg p-4 shadow-md hover:shadow-lg transition-shadow w-80 border-2 border-clinic-primary">
-      <CardContent className="p-0 space-y-4">
-        <div className="flex items-center gap-3 pt-3">
-          <Avatar className="h-10 w-10 border-2 border-clinic-primary">
-            <AvatarImage alt="Avatar" src={image || "/placeholder.svg"} />
-            <AvatarFallback className="bg-clinic-primary/80 text-white">
-              {author
-                .split(" ")
-                .map((n) => n[0])
-                .join("")}
-            </AvatarFallback>
-          </Avatar>
-          <div>
-            <h3 className="font-semibold">{author}</h3>
-            {role && <p className="text-xs text-clinic-dark">{role}</p>}
-          </div>
-        </div>
-
-        <p className="text-gray-600 italic text-sm">{content}</p>
-      </CardContent>
-    </Card>
-  );
-};
+import ReviewCard from "@/components/reviews/ReviewCard";
+import { GOOGLE_REVIEWS_URL, googleReviews } from "@/components/data/reviews";
 
 export function TestimonialMarquee() {
   return (
@@ -92,22 +12,23 @@ export function TestimonialMarquee() {
         </p>
         <h2 className="text-3xl font-bold">What Our Patients Say</h2>
         <p className="text-gray-500 mt-2 max-w-lg mx-auto">
-          Real stories from our patients about their experience with our
-          services and care.
+          Real reviews from our patients on Google.
         </p>
+        <a
+          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-clinic-dark hover:underline"
+          href={GOOGLE_REVIEWS_URL}
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Read all reviews on Google
+          <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+        </a>
       </div>
-      <Marquee pauseOnHover className="[--duration:30s]">
-        {testimonials.map((testimonial, index) => (
-          <TestimonialCard {...testimonial} key={index} />
+      <div className="container mx-auto grid grid-cols-1 gap-6 px-4 md:grid-cols-2 lg:grid-cols-3">
+        {googleReviews.map((review) => (
+          <ReviewCard key={review.author} review={review} />
         ))}
-      </Marquee>
-      <Marquee pauseOnHover reverse className="[--duration:30s]">
-        {testimonials.map((testimonial, index) => (
-          <TestimonialCard {...testimonial} key={index} />
-        ))}
-      </Marquee>
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-background" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-1/4 bg-gradient-to-l from-background" />
+      </div>
     </div>
   );
 }

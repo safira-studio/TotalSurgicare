@@ -1,63 +1,10 @@
 import React from "react";
-import { Star, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
-import { Card, CardContent } from "@/components/ui/card";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import ReviewCard from "@/components/reviews/ReviewCard";
 
 import { googleMapsUrls } from "./index";
-import type { CityConfig, CityReview } from "./types";
-
-const Stars = ({ rating }: { rating: number }) => (
-  <div
-    aria-label={`Rated ${rating} out of 5`}
-    className="flex items-center gap-0.5"
-    role="img"
-  >
-    {Array.from({ length: 5 }, (_, i) => (
-      <Star
-        key={i}
-        aria-hidden="true"
-        className={
-          i < rating
-            ? "w-4 h-4 fill-amber-400 text-amber-400"
-            : "w-4 h-4 text-gray-200"
-        }
-      />
-    ))}
-  </div>
-);
-
-const ReviewCard = ({ author, rating, treatment, content }: CityReview) => (
-  <Card className="h-full bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl transition-shadow duration-300">
-    <CardContent className="p-7 flex flex-col h-full gap-4">
-      <div className="flex items-start justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <Avatar className="h-11 w-11 border-2 border-clinic-primary/20">
-            <AvatarFallback className="bg-clinic-primary/10 text-clinic-dark font-semibold">
-              {author
-                .split(" ")
-                .map((n) => n[0])
-                .join("")}
-            </AvatarFallback>
-          </Avatar>
-          <div>
-            <h3 className="font-semibold text-gray-900 leading-tight">
-              {author}
-            </h3>
-            {treatment && (
-              <p className="text-xs text-clinic-dark font-medium mt-0.5">
-                {treatment}
-              </p>
-            )}
-          </div>
-        </div>
-        <Stars rating={rating} />
-      </div>
-
-      <p className="text-gray-600 text-sm leading-relaxed">{content}</p>
-    </CardContent>
-  </Card>
-);
+import type { CityConfig } from "./types";
 
 const CityTestimonials = ({ city }: { city: CityConfig }) => {
   // The "read more on Google" CTA needs a real profile to point at. Cities
@@ -90,7 +37,7 @@ const CityTestimonials = ({ city }: { city: CityConfig }) => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {city.reviews.map((review) => (
-            <ReviewCard key={review.author} {...review} />
+            <ReviewCard key={review.author} review={review} />
           ))}
         </div>
 

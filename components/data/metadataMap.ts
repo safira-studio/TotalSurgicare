@@ -12,7 +12,7 @@ export const metadataMap: Record<
   lipoma: {
     title: "Total Surgicare: Lipoma Treatment in Pune",
     description:
-      "Get lipoma treatment in Pune with painless removal by expert surgeons at Total Surgicare. Quick procedure that gives long-term results",
+      "Get lipoma treatment in Pune with removal by expert surgeons at Total Surgicare. Quick procedure that gives long-term results",
     keywords: "Lipoma Treatment in Pune",
   },
   gynecomastia: {
@@ -27,17 +27,17 @@ export const metadataMap: Record<
       "Early diagnosis and treatment of breast lumps in Pune through expert assessment, imaging, and surgical care at Total Surgicare.",
     keywords: "Breast Lump Treatment in Pune",
   },
-  "umbillical-hernia-surgery": {
-    title: "Total Surgicare: Painless Umbilical Hernia Surgery in Pune",
+  "umbilical-hernia-surgery": {
+    title: "Total Surgicare: Umbilical Hernia Surgery in Pune",
     description:
-      "Have a painless umbilical hernia surgery in Pune with efficient laparoscopic procedures and post-surgery treatment at Total Surgicare.",
-    keywords: "Painless Umbilical Hernia Surgery in Pune",
+      "Have umbilical hernia surgery in Pune with efficient laparoscopic procedures and post-surgery treatment at Total Surgicare.",
+    keywords: "Umbilical Hernia Surgery in Pune",
   },
   "piles-treatment": {
-    title: "Total Surgicare: Best Piles Treatment in Pune",
+    title: "Total Surgicare: Piles Treatment in Pune",
     description:
-      "Book the best piles treatment in Pune using painless laser surgery with quick recovery and expert doctors at Total Surgicare.",
-    keywords: "Best Piles Treatment in Pune",
+      "Book piles treatment in Pune using laser surgery with quick recovery and expert doctors at Total Surgicare.",
+    keywords: "Piles Treatment in Pune",
   },
   myomectomy: {
     title: "Total Surgicare: Myomectomy Surgery in Pune",
@@ -100,10 +100,10 @@ export const metadataMap: Record<
     keywords: "Fistula Treatment in Pune",
   },
   hysterectomy: {
-    title: "Total Surgicare: Painless Hysterectomy in Pune",
+    title: "Total Surgicare: Hysterectomy in Pune",
     description:
-      "Total Surgicare provides painless hysterectomy in Pune through skilled gynaecologists for quick recovery using minimally invasive methods.",
-    keywords: "Painless Hysterectomy in Pune",
+      "Total Surgicare provides hysterectomy in Pune through skilled gynaecologists for quick recovery using minimally invasive methods.",
+    keywords: "Hysterectomy in Pune",
   },
   "breast-augmentation": {
     title: "Total Surgicare: Breast Augmentation Surgery in Pune",
@@ -114,13 +114,13 @@ export const metadataMap: Record<
   "enlarged-prostate-surgery": {
     title: "Total Surgicare: Prostate Enlargement Surgery in Pune",
     description:
-      "Painless and safe prostatic surgery in Pune through the state-of-the-art equipment by skilful urethrologists at Total Surgicare.",
+      "Safe prostate surgery in Pune through the state-of-the-art equipment by skilful urethrologists at Total Surgicare.",
     keywords: "Prostate Enlargement Surgery in Pune",
   },
   "rectal-prolapse": {
     title: "Total Surgicare: Rectal Prolapse Treatment in Pune",
     description:
-      "Embrace high-quality rectal prolapse treatment in Pune by experts who guarantee minimal discomfort and a speedy recovery at Total Surgicare.",
+      "Embrace high-quality rectal prolapse treatment in Pune by experts who focus on comfort and recovery at Total Surgicare.",
     keywords: "Rectal Prolapse Treatment in Pune",
   },
   "av-fistula": {
@@ -132,7 +132,7 @@ export const metadataMap: Record<
   "inguinal-hernia-surgery": {
     title: "Total Surgicare: Inguinal Hernia Surgery in Pune",
     description:
-      "At Total Surgicare, inguinal hernia surgery in Pune is performed using modern laparoscopic methods and individualized treatment by the best doctors.",
+      "At Total Surgicare, inguinal hernia surgery in Pune is performed using modern laparoscopic methods and individualized treatment by experienced doctors.",
     keywords: "Inguinal Hernia Surgery in Pune",
   },
   "hernia-surgery": {
@@ -144,13 +144,13 @@ export const metadataMap: Record<
   "stapler-circumcision": {
     title: "Total Surgicare: Stapler Circumcision in Pune",
     description:
-      "If you are looking for a stapler circumcision treatment in Pune, you can be assured that it is a painless surgery performed by highly trained doctors with a quick recovery.",
+      "Stapler circumcision in Pune, performed by highly trained doctors, with a quick recovery.",
     keywords: "Stapler Circumcision in Pune",
   },
   appendectomy: {
     title: "Total Surgicare: Appendicitis Treatment in Pune",
     description:
-      "Find the best appendicitis treatment in Pune with quick diagnosis, specialist surgery, and rapid recovery at the Total Surgicare.",
+      "Find appendicitis treatment in Pune with quick diagnosis, specialist surgery, and rapid recovery at the Total Surgicare.",
     keywords: "Appendicitis Treatment in Pune",
   },
   "coronary-artery-bypass-grafting-cabg": {

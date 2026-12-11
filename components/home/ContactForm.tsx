@@ -9,9 +9,7 @@ import {
   Twitter,
   Instagram,
 } from "lucide-react";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Button } from "@/components/ui/button";
+import AppointmentForm from "@/components/AppointmentForm";
 import { Card } from "@/components/ui/card";
 import { siteConfig } from "@/config/site";
 
@@ -38,11 +36,6 @@ const ContactInfo = ({
 };
 
 const ContactForm = () => {
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // Form submission logic would go here
-  };
-
   return (
     <div className="w-full py-12 mb-6 ">
       <div className="container mx-auto px-4 ">
@@ -66,7 +59,7 @@ const ContactForm = () => {
                 content={
                   <a
                     className="hover:text-clinic-dark transition-colors"
-                    href="tel:+1234567890"
+                    href={`tel:${siteConfig.contact.phone.primary}`}
                   >
                     {siteConfig.contact.phone.primary}
                   </a>
@@ -79,7 +72,7 @@ const ContactForm = () => {
                 content={
                   <a
                     className="hover:text-clinic-dark transition-colors"
-                    href="mailto:info@totalsurgicare.com"
+                    href={`mailto:${siteConfig.contact.email.primary}`}
                   >
                     {siteConfig.contact.email.primary}
                   </a>
@@ -116,77 +109,10 @@ const ContactForm = () => {
           </div>
 
           <div className="lg:col-span-2">
-            <Card className="p-8 border-2 border-clinic-primary">
-              <h3 className="text-xl font-onest mb-6">Send us a Message</h3>
-
-              <form className="space-y-4" onSubmit={handleSubmit}>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label
-                      className="text-sm font-medium text-gray-700"
-                      htmlFor="name"
-                    >
-                      Full Name
-                    </label>
-                    <Input required id="name" placeholder="Your name" />
-                  </div>
-
-                  <div className="space-y-2">
-                    <label
-                      className="text-sm font-medium text-gray-700"
-                      htmlFor="email"
-                    >
-                      Email Address
-                    </label>
-                    <Input
-                      required
-                      id="email"
-                      placeholder="Your email"
-                      type="email"
-                    />
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <label
-                    className="text-sm font-medium text-gray-700"
-                    htmlFor="subject"
-                  >
-                    Subject
-                  </label>
-                  <Input
-                    required
-                    id="subject"
-                    placeholder="How can we help you?"
-                  />
-                </div>
-
-                <div className="space-y-2">
-                  <label
-                    className="text-sm font-medium text-gray-700"
-                    htmlFor="message"
-                  >
-                    Your Message
-                  </label>
-                  <Textarea
-                    required
-                    id="message"
-                    placeholder="Please share the details of your request..."
-                    rows={5}
-                  />
-                </div>
-
-                <div className="pt-2">
-                  <Button
-                    aria-label="Send Message"
-                    className="bg-clinic-primary hover:bg-clinic-dark w-full md:w-auto"
-                    type="submit"
-                  >
-                    Send Message
-                  </Button>
-                </div>
-              </form>
-            </Card>
+            <AppointmentForm
+              formClass="space-y-4"
+              parentClass="border-2 border-clinic-primary"
+            />
           </div>
         </div>
       </div>

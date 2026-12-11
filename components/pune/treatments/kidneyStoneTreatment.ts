@@ -5,18 +5,12 @@ export const kidneyStoneTreatmentPune: MedicalCondition = {
   slug: "kidney-stone-treatment-rirspcnlursl",
   name: "Kidney Stone",
   overview: {
-    title: "Best Kidney Stone Treatment in Pune – RIRS, PCNL & URSL",
+    title: "Kidney Stone Treatment in Pune – RIRS, PCNL & URSL",
     brief:
-      "Suffering from kidney stones and searching for the best treatment in Pune? Total Surgicare's Wanowarie clinic offers advanced laser-based stone removal — RIRS, PCNL, and URSL — performed by experienced urologists with scarless techniques and fast recovery.",
+      "Suffering from kidney stones and searching for treatment in Pune? Total Surgicare's Wanowarie clinic offers advanced laser-based stone removal (RIRS, PCNL and URSL), performed by experienced urologists with scarless techniques and fast recovery.",
     alternateNames: [
       { language: "Hindi", name: "गुर्दे की पथरी" },
       { language: "Marathi", name: "मूतखडा" },
-    ],
-    badges: [
-      { title: "Scarless Procedures", description: "No large incisions" },
-      { title: "Advanced Laser Technology", description: "Holmium laser lithotripsy" },
-      { title: "Expert Urologists", description: "Specialized in endourology" },
-      { title: "Quick Recovery", description: "Return to routine within days" },
     ],
   },
   aboutCondition: {
@@ -143,42 +137,12 @@ export const kidneyStoneTreatmentPune: MedicalCondition = {
     },
     {
       title: "FREE Consultation with Experienced Urologists",
-      description: "8–15 years of specialized endourology experience.",
+      description: "Consultation with our surgical team.",
     },
     { title: "Quick Recovery", description: "Most patients resume normal activity within days." },
     {
       title: "End-to-End Insurance Assistance",
       description: "We handle paperwork and claims for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get the best kidney stone treatment in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers RIRS, PCNL, and URSL kidney stone treatments, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Which treatment is best for kidney stones — RIRS, PCNL, or URSL?",
-      answer:
-        "It depends on stone size and location. RIRS and URSL suit smaller stones with no incisions, while PCNL is recommended for larger stones above 2cm. Our urologists recommend the right option after imaging.",
-    },
-    {
-      question: "Is kidney stone surgery painful?",
-      answer:
-        "These are minimally invasive, scarless procedures performed under anesthesia, with most patients experiencing only mild discomfort during recovery.",
-    },
-    {
-      question: "How long is the hospital stay for kidney stone surgery?",
-      answer:
-        "RIRS and URSL are often day-care procedures, while PCNL may require a 1–2 day hospital stay depending on stone complexity.",
-    },
-    {
-      question: "Does Total Surgicare accept insurance for kidney stone treatment?",
-      answer: "Yes, we assist with cashless and reimbursement insurance claims and offer 0% interest EMI options.",
-    },
-    {
-      question: "How do I book a consultation for kidney stone treatment in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our urology team.",
     },
   ],
 };

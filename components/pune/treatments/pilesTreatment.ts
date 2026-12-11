@@ -5,18 +5,12 @@ export const pilesTreatmentPune: MedicalCondition = {
   slug: "piles-treatment",
   name: "Piles",
   overview: {
-    title: "Best Piles Treatment in Pune – Laser & Painless Piles Surgery",
+    title: "Piles Treatment in Pune – Laser Piles Surgery",
     brief:
       "Looking for piles treatment in Pune? Total Surgicare's Wanowarie clinic offers advanced laser piles surgery, a painless, daycare procedure with no cuts or stitches performed by experienced proctology surgeons with quick recovery and minimal downtime.",
     alternateNames: [
       { language: "Hindi", name: "बवासीर का इलाज" },
       { language: "Marathi", name: "मूळव्याध उपचार" },
-    ],
-    badges: [
-      { title: "Laser Technology", description: "No cuts, no stitches" },
-      { title: "Painless Procedure", description: "Minimal post-op discomfort" },
-      { title: "Expert Surgeons", description: "Specialized in proctology" },
-      { title: "Same-Day Discharge", description: "Back home within hours" },
     ],
   },
   aboutCondition: {
@@ -142,35 +136,6 @@ export const pilesTreatmentPune: MedicalCondition = {
     {
       title: "End-to-End Insurance Assistance",
       description: "We manage claims and paperwork for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get piles treatment in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers laser and stapler piles surgery, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Is laser piles surgery painful?",
-      answer:
-        "Laser piles surgery is minimally invasive with little to no cutting, so most patients experience significantly less pain than with conventional surgery.",
-    },
-    {
-      question: "How long does piles surgery take?",
-      answer: "Laser piles surgery typically takes 20–30 minutes, with most patients discharged the same day.",
-    },
-    {
-      question: "Is piles treatment covered by insurance in Pune?",
-      answer: "Yes, we assist with cashless and reimbursement claims across major insurers, and offer 0% interest EMI options.",
-    },
-    {
-      question: "Can piles be treated without surgery?",
-      answer:
-        "Mild (Grade I/II) piles can often be managed with diet, lifestyle changes, and medication; surgery is generally recommended for more advanced or persistent cases.",
-    },
-    {
-      question: "How do I book a consultation for piles treatment in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our surgical team.",
     },
   ],
 };

@@ -63,7 +63,7 @@ const TMTService = () => {
               The Treadmill Stress Test (TMT), also known as an Exercise Stress
               Test or Stress ECG, measures how your heart performs under
               physical stress. Many heart problems only become evident when the
-              heart is working harder — this test safely simulates that exertion
+              heart is working harder. This test safely simulates that exertion
               while continuously monitoring your cardiac response.
             </p>
             <p className="text-gray-600 mb-8">

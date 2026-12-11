@@ -5,7 +5,7 @@ export const staplerCircumcisionMumbai: MedicalCondition = {
   slug: "stapler-circumcision",
   name: "Stapler Circumcision",
   overview: {
-    title: "Best Stapler Circumcision in Mumbai for Stitchless Treatment",
+    title: "Stapler Circumcision in Mumbai with the ZSR Stapler",
     brief:
       "Looking for advanced stapler circumcision in Mumbai? Total Surgicare provides modern circumcision treatment using the ZSR stapler technique for patients who are medically suitable for the procedure. The technique is designed to remove the foreskin in a controlled manner while sealing the tissue edges at the same time, which can help reduce bleeding and avoid conventional stitches.",
     alternateNames: [
@@ -13,24 +13,6 @@ export const staplerCircumcisionMumbai: MedicalCondition = {
       { language: "Also called", name: "ZSR Circumcision" },
       { language: "Marathi", name: "सुंता" },
       { language: "Hindi", name: "खतना" },
-    ],
-    badges: [
-      {
-        title: "Stitchless Procedure",
-        description: "Uses a stapler instead of conventional sutures",
-      },
-      {
-        title: "Minimal Bleeding",
-        description: "The stapling technique helps seal the tissue during the procedure",
-      },
-      {
-        title: "Quick Procedure",
-        description: "Usually completed within a short surgical session",
-      },
-      {
-        title: "Faster Recovery",
-        description: "Return to routine activities as advised by the surgeon",
-      },
     ],
   },
   aboutCondition: {
@@ -189,7 +171,6 @@ export const staplerCircumcisionMumbai: MedicalCondition = {
         description:
           "A specialized stapling device removes the foreskin and seals the edges during the procedure.",
         benefits: [
-          "No conventional stitches",
           "Minimal bleeding",
           "Small wound area",
           "Suitable for selected patients",
@@ -268,38 +249,6 @@ export const staplerCircumcisionMumbai: MedicalCondition = {
       title: "Complete Treatment Support",
       description:
         "Consultation, procedure and follow-up care under one roof.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get stapler circumcision in Mumbai?",
-      answer:
-        "Total Surgicare provides modern circumcision treatment in Mumbai, including stapler-based techniques for suitable patients.",
-    },
-    {
-      question: "Is stapler circumcision painful?",
-      answer:
-        "The procedure is performed under anaesthesia. Some discomfort, swelling or sensitivity may occur during the healing period and can be managed according to the surgeon's instructions.",
-    },
-    {
-      question: "How long does circumcision recovery take?",
-      answer:
-        "Recovery varies from person to person. Your surgeon will provide specific instructions based on the procedure and your individual condition.",
-    },
-    {
-      question: "Is stapler circumcision suitable for everyone?",
-      answer:
-        "Not necessarily. The surgeon first examines the patient and recommends the appropriate technique based on the foreskin condition and overall health.",
-    },
-    {
-      question: "Can adults undergo stapler circumcision?",
-      answer:
-        "Yes. Adults may undergo circumcision when medically appropriate or for personal, cultural or religious reasons.",
-    },
-    {
-      question: "How can I book a consultation in Mumbai?",
-      answer:
-        "You can contact Total Surgicare or book an appointment through the website for a consultation with the surgical team.",
     },
   ],
 };

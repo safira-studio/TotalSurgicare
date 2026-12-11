@@ -9,11 +9,11 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Orthopaedic Surgery - ACL, Hip & Knee Replacement | Total Surgicare",
   description:
-    "Expert orthopaedic care at Total Surgicare Pune — ACL Reconstruction, Hip Joint Replacement, and Knee Joint Replacement by experienced surgeons using the latest minimally invasive techniques.",
+    "Expert orthopaedic care at Total Surgicare Pune: ACL Reconstruction, Hip Joint Replacement, and Knee Joint Replacement by experienced surgeons using the latest minimally invasive techniques.",
   openGraph: {
     title: "Orthopaedic Surgery - Total Surgicare",
     description:
-      "Expert orthopaedic care at Total Surgicare Pune — ACL Reconstruction, Hip Joint Replacement, and Knee Joint Replacement.",
+      "Expert orthopaedic care at Total Surgicare Pune: ACL Reconstruction, Hip Joint Replacement, and Knee Joint Replacement.",
     url: "https://totalsurgicare.com/orthopaedic",
     images: [
       {

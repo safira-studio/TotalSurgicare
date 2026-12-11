@@ -96,8 +96,6 @@ export default function Contact() {
                     <h3 className="font-semibold text-gray-800 mb-1">Email</h3>
                     <p className="text-gray-600">
                       {siteConfig.contact.email.primary}
-                      <br />
-                      {siteConfig.contact.email.support}
                     </p>
                   </div>
                 </div>

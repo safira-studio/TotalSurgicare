@@ -275,7 +275,7 @@ export const rectalProlapse: MedicalCondition = {
     {
       title: "Experienced Colorectal Surgeons",
       description:
-        "Our experts deliver personalized treatment and follow-up care to ensure the best outcomes.",
+        "Our experts deliver personalized treatment and follow-up care to ensure good outcomes.",
     },
   ],
 };

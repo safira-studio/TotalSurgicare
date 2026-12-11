@@ -1,49 +1,45 @@
 "use client";
-import { useState } from "react";
+import { useId, useState } from "react";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useForm } from "react-hook-form";
+
 import { Button } from "@/components/ui/button";
-import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
-  Select,
-  SelectTrigger,
-  SelectValue,
-  SelectContent,
-  SelectItem,
-} from "@/components/ui/select";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { useForm } from "react-hook-form";
-import { z } from "zod";
+  INSURANCE_OPTIONS,
+  LEAD_CITIES,
+  leadSchema,
+  type Lead,
+} from "@/lib/leadSchema";
+import { trackLead } from "@/lib/track";
 import { cn } from "@/lib/utils";
 
-const specialties = [
-  "Proctology",
-  "Laparoscopy",
-  "Urology",
+const PROCEDURES = [
+  "Piles",
+  "Fissure",
+  "Fistula",
+  "Hernia",
+  "Gallbladder stones",
+  "Circumcision",
+  "Varicose veins",
+  "Kidney stone",
+  "Prostate",
+  "Lipoma or cyst",
+  "Gynecomastia",
   "Gynaecology",
-  "Aesthetics",
-  "Vascular",
-  "Opthalmology",
+  "Cataract",
   "Cardiology",
   "Orthopaedic",
-  "Diagnostic",
-  "Post Surgery Care",
+  "Diagnostics",
+  "Post-surgery or elderly care",
+  "Other",
 ];
 
-const formSchema = z.object({
-  specialty: z.string().min(1, "Please select a department"),
-  name: z.string().min(2, "Name is required"),
-  phone: z
-    .string()
-    .regex(/^\+?[0-9]{10,15}$/, "Please enter a valid phone number"),
-  gender: z.string().min(1, "Please select your gender"),
-  email: z.string().email("Please enter a valid email address"),
-  reason: z
-    .string()
-    .min(10, "Please provide a reason for your visit (min 10 characters)"),
-});
-
-type FormValues = z.infer<typeof formSchema>;
+const FOCUS =
+  "focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary";
+const SELECT =
+  "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-gray-900";
 
 interface AppointmentProps {
   parentClass?: string;
@@ -52,6 +48,13 @@ interface AppointmentProps {
   formClass?: string;
 }
 
+const FieldError = ({ message }: { message?: string }) =>
+  message ? (
+    <p className="text-red-600 text-xs mt-1" role="alert">
+      {message}
+    </p>
+  ) : null;
+
 export default function AppointmentForm({
   parentClass = "",
   colorClass = "",
@@ -59,53 +62,38 @@ export default function AppointmentForm({
   formClass = "",
 }: AppointmentProps) {
   const [submitted, setSubmitted] = useState(false);
-  const [submittedData, setSubmittedData] = useState<FormValues | null>(null);
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [failed, setFailed] = useState(false);
+  // The homepage renders this form twice, so field ids must be unique.
+  const id = useId();
 
   const {
     register,
     handleSubmit,
-    formState: { errors },
-    setValue,
+    formState: { errors, isSubmitting },
     watch,
     reset,
-  } = useForm<FormValues>({
-    resolver: zodResolver(formSchema),
-    defaultValues: {
-      specialty: "",
-      name: "",
-      phone: "",
-      gender: "",
-      email: "",
-      reason: "",
-    },
-  });
+  } = useForm<Lead>({ resolver: zodResolver(leadSchema) });
 
-  const specialty = watch("specialty");
-  const gender = watch("gender");
+  const city = watch("city");
+  const fieldClass = cn(FOCUS, colorClass);
+  const selectClass = cn(SELECT, FOCUS, colorClass);
 
-  const onSubmit = async (data: FormValues) => {
-    setIsSubmitting(true);
+  const onSubmit = async (lead: Lead) => {
+    setFailed(false);
     try {
       const res = await fetch("/api/book", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify(lead),
       });
 
-      const result = await res.json();
+      if (!res.ok) throw new Error(`Booking failed with ${res.status}`);
 
-      if (result.success) {
-        setSubmitted(true);
-        setSubmittedData(data);
-      } else {
-        alert(`Booking failed: ${result.error || "Unknown error"}`);
-      }
+      trackLead("form");
+      setSubmitted(true);
     } catch (error) {
       console.error("Booking error:", error);
-      alert("An error occurred while booking the appointment.");
-    } finally {
-      setIsSubmitting(false);
+      setFailed(true);
     }
   };
 
@@ -117,267 +105,179 @@ export default function AppointmentForm({
       )}
     >
       {submitted ? (
-        <div className="text-center space-y-6">
-          <div className="mx-auto w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
-            <svg
-              className="w-8 h-8 text-green-600"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M5 13l4 4L19 7"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-              />
-            </svg>
-          </div>
-
-          <div className="space-y-3">
-            <h3 className="text-2xl font-onest font-semibold text-gray-900">
-              Appointment Booked Successfully!
-            </h3>
-            <p className="text-gray-600 text-lg">
-              Your appointment for{" "}
-              <span className="font-semibold text-clinic-secondary">
-                {submittedData?.specialty}
-              </span>{" "}
-              has been confirmed.
-            </p>
-          </div>
-
-          <div className="bg-gray-50 rounded-lg p-4 space-y-2 text-left">
-            <h4 className="font-semibold text-gray-900 mb-3">
-              Appointment Details:
-            </h4>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-              <div>
-                <span className="text-gray-500">Patient Name:</span>
-                <p className="font-medium">{submittedData?.name}</p>
-              </div>
-              <div>
-                <span className="text-gray-500">Department:</span>
-                <p className="font-medium">{submittedData?.specialty}</p>
-              </div>
-              <div>
-                <span className="text-gray-500">Phone:</span>
-                <p className="font-medium">{submittedData?.phone}</p>
-              </div>
-              <div>
-                <span className="text-gray-500">Email:</span>
-                <p className="font-medium">{submittedData?.email}</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
-            <div className="flex items-start space-x-3">
-              <svg
-                className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                />
-              </svg>
-              <div className="text-left">
-                <p className="text-blue-800 font-medium text-sm">
-                  What&apos;s Next?
-                </p>
-                <p className="text-blue-700 text-sm mt-1">
-                  We will contact you within 24 hours on your provided phone
-                  number and email to confirm your appointment time and provide
-                  further instructions.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex flex-col sm:flex-row gap-3 pt-4">
-            <Button
-              className="flex-1 border-clinic-secondary text-clinic-secondary hover:bg-clinic-secondary hover:text-white"
-              variant="outline"
-              onClick={() => {
-                setSubmitted(false);
-                setSubmittedData(null);
-                reset();
-              }}
-            >
-              Book Another Appointment
-            </Button>
-          </div>
+        <div className="text-center space-y-5" role="status">
+          <p className="text-xl font-onest text-gray-900">
+            Thank you. A doctor will call you within 2 hours (calls until 8
+            pm).
+          </p>
+          <Button
+            className="border-clinic-secondary text-clinic-secondary hover:bg-clinic-secondary hover:text-white"
+            variant="outline"
+            onClick={() => {
+              setSubmitted(false);
+              reset();
+            }}
+          >
+            Send another enquiry
+          </Button>
         </div>
       ) : (
         <>
-          <h3 className="text-xl font-onest mb-6">Book an Appointment</h3>
+          <h3 className="text-xl font-onest mb-6 text-gray-900">
+            Talk to a doctor
+          </h3>
 
-          <form className={cn("", formClass)} onSubmit={handleSubmit(onSubmit)}>
-            <div className="space-y-2">
-              <Label className="text-sm font-medium">Select Department</Label>
-              <Select
-                value={specialty}
-                onValueChange={(value) => setValue("specialty", value)}
-              >
-                <SelectTrigger
-                  aria-label="select specialty"
-                  className={cn(
-                    "w-full focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                    colorClass
-                  )}
-                >
-                  <SelectValue placeholder="Select a specialty" />
-                </SelectTrigger>
-                <SelectContent>
-                  {specialties.map((s, index) => (
-                    <SelectItem key={index} value={s}>
-                      {s}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-              {errors.specialty && (
-                <p className="text-red-500 text-xs mt-1">
-                  {errors.specialty.message}
-                </p>
-              )}
-            </div>
-
-            <div className="space-y-2">
-              <Label className="text-sm font-medium" htmlFor="name">
-                Full Name
+          <form
+            noValidate
+            className={cn("space-y-3", formClass)}
+            onSubmit={handleSubmit(onSubmit)}
+          >
+            <div className="space-y-1">
+              <Label className="text-sm font-medium" htmlFor={`${id}name`}>
+                Name
               </Label>
               <Input
-                className={cn(
-                  "focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                  colorClass
-                )}
                 autoComplete="name"
-                id="name"
+                className={fieldClass}
+                id={`${id}name`}
                 placeholder="Your full name"
                 {...register("name")}
               />
-              {errors.name && (
-                <p className="text-red-500 text-xs mt-1">
-                  {errors.name.message}
-                </p>
-              )}
+              <FieldError message={errors.name?.message} />
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <div className="space-y-2">
-                <Label className="text-sm font-medium" htmlFor="phone">
-                  Phone Number
-                </Label>
-                <Input
-                  className={cn(
-                    "focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                    colorClass
-                  )}
-                  autoComplete="tel"
-                  inputMode="tel"
-                  type="tel"
-                  id="phone"
-                  placeholder="Your phone number"
-                  {...register("phone")}
-                />
-                {errors.phone && (
-                  <p className="text-red-500 text-xs mt-1">
-                    {errors.phone.message}
-                  </p>
-                )}
-              </div>
-
-              <div className="space-y-2">
-                <Label className="text-sm font-medium">Gender</Label>
-                <Select
-                  value={gender}
-                  onValueChange={(value) => setValue("gender", value)}
-                >
-                  <SelectTrigger
-                    aria-label="Select Gender"
-                    className={cn(
-                      "w-full focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                      colorClass
-                    )}
-                  >
-                    <SelectValue placeholder="Select gender" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="Male">Male</SelectItem>
-                    <SelectItem value="Female">Female</SelectItem>
-                  </SelectContent>
-                </Select>
-                {errors.gender && (
-                  <p className="text-red-500 text-xs mt-1">
-                    {errors.gender.message}
-                  </p>
-                )}
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              <Label className="text-sm font-medium" htmlFor="email">
-                Email Address
+            <div className="space-y-1">
+              <Label className="text-sm font-medium" htmlFor={`${id}phone`}>
+                Phone
               </Label>
               <Input
-                className={cn(
-                  "focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                  colorClass
-                )}
+                autoComplete="tel"
+                className={fieldClass}
+                id={`${id}phone`}
+                inputMode="tel"
+                placeholder="Your phone number"
+                type="tel"
+                {...register("phone")}
+              />
+              <FieldError message={errors.phone?.message} />
+            </div>
+
+            <div className="space-y-1">
+              <Label className="text-sm font-medium" htmlFor={`${id}city`}>
+                City
+              </Label>
+              <select
+                className={selectClass}
+                defaultValue=""
+                id={`${id}city`}
+                {...register("city")}
+              >
+                <option disabled value="">
+                  Select your city
+                </option>
+                {LEAD_CITIES.map((option) => (
+                  <option key={option}>{option}</option>
+                ))}
+              </select>
+              <FieldError message={errors.city?.message} />
+            </div>
+
+            {city === "Other" && (
+              <div className="space-y-1">
+                <Label
+                  className="text-sm font-medium"
+                  htmlFor={`${id}otherCity`}
+                >
+                  Your city
+                </Label>
+                <Input
+                  className={fieldClass}
+                  id={`${id}otherCity`}
+                  {...register("otherCity")}
+                />
+                <FieldError message={errors.otherCity?.message} />
+              </div>
+            )}
+
+            <div className="space-y-1">
+              <Label
+                className="text-sm font-medium"
+                htmlFor={`${id}procedure`}
+              >
+                Procedure
+              </Label>
+              <select
+                className={selectClass}
+                defaultValue=""
+                id={`${id}procedure`}
+                {...register("procedure")}
+              >
+                <option disabled value="">
+                  Select a procedure
+                </option>
+                {PROCEDURES.map((option) => (
+                  <option key={option}>{option}</option>
+                ))}
+              </select>
+              <FieldError message={errors.procedure?.message} />
+            </div>
+
+            <div className="space-y-1">
+              <Label
+                className="text-sm font-medium"
+                htmlFor={`${id}insurance`}
+              >
+                Do you have insurance?
+              </Label>
+              <select
+                className={selectClass}
+                defaultValue=""
+                id={`${id}insurance`}
+                {...register("insurance")}
+              >
+                <option disabled value="">
+                  Select
+                </option>
+                {INSURANCE_OPTIONS.map((option) => (
+                  <option key={option}>{option}</option>
+                ))}
+              </select>
+              <FieldError message={errors.insurance?.message} />
+            </div>
+
+            <div className="space-y-1">
+              <Label className="text-sm font-medium" htmlFor={`${id}email`}>
+                Email (optional)
+              </Label>
+              <Input
                 autoComplete="email"
-                id="email"
+                className={fieldClass}
+                id={`${id}email`}
                 placeholder="Your email address"
                 type="email"
                 {...register("email")}
               />
-              {errors.email && (
-                <p className="text-red-500 text-xs mt-1">
-                  {errors.email.message}
-                </p>
-              )}
+              <FieldError message={errors.email?.message} />
             </div>
 
-            <div className="space-y-2">
-              <Label className="text-sm font-medium" htmlFor="reason">
-                Reason for Visit
-              </Label>
-              <Textarea
-                className={cn(
-                  "focus:ring-2 focus:ring-clinic-secondary focus-visible:ring-clinic-secondary",
-                  colorClass
-                )}
-                id="reason"
-                placeholder="Please briefly describe your symptoms or reason for the appointment"
-                rows={3}
-                {...register("reason")}
-              />
-              {errors.reason && (
-                <p className="text-red-500 text-xs mt-1">
-                  {errors.reason.message}
-                </p>
-              )}
-            </div>
+            <FieldError
+              message={
+                failed
+                  ? "We could not send your enquiry. Please call +91 96655 51711."
+                  : undefined
+              }
+            />
 
-            <div className="pt-2">
-              <Button
-                className={cn(
-                  "w-full bg-clinic-secondary hover:bg-clinic-secondaryDark text-white",
-                  buttonClass,
-                  isSubmitting && "opacity-50 cursor-not-allowed"
-                )}
-                disabled={isSubmitting}
-                type="submit"
-              >
-                {isSubmitting ? "Submitting..." : "Book Appointment"}
-              </Button>
-            </div>
+            <Button
+              className={cn(
+                "w-full bg-clinic-secondary hover:bg-clinic-secondaryDark text-white",
+                buttonClass
+              )}
+              disabled={isSubmitting}
+              type="submit"
+            >
+              {isSubmitting ? "Sending..." : "Request a call"}
+            </Button>
           </form>
         </>
       )}

@@ -92,7 +92,7 @@ const RemotePatientMonitoring = () => {
         </div>
 
         <div className="bg-white rounded-2xl p-8 shadow-lg">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
+          <div>
             <div>
               <h3 className="text-2xl font-bold text-clinic-secondary mb-4">
                 How RPM Transforms Recovery
@@ -144,33 +144,6 @@ const RemotePatientMonitoring = () => {
                       monitoring
                     </p>
                   </div>
-                </div>
-              </div>
-            </div>
-            <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6">
-              <h4 className="text-xl font-bold text-blue-900 mb-4 text-center">
-                RPM Benefits
-              </h4>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-orange-600">75%</div>
-                  <div className="text-sm text-gray-600">
-                    Fewer Readmissions
-                  </div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-orange-600">90%</div>
-                  <div className="text-sm text-gray-600">
-                    Patient Satisfaction
-                  </div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-orange-600">60%</div>
-                  <div className="text-sm text-gray-600">Faster Recovery</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-orange-600">24/7</div>
-                  <div className="text-sm text-gray-600">Monitoring</div>
                 </div>
               </div>
             </div>

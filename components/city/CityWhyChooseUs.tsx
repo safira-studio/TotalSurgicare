@@ -58,7 +58,7 @@ const reasons: Omit<ReasonProps, "index">[] = [
   },
   {
     title: "Affordable and Transparent Healthcare",
-    body: "We give patients clear, upfront pricing with no hidden charges. Treatment packages are designed to be budget-friendly, and we offer EMI options for those who need to spread out payments. Good surgical care shouldn't be out of reach because of cost, and we work to keep it accessible without cutting corners on quality.",
+    body: "We give patients clear, upfront pricing with no hidden charges. Treatment packages are designed to be budget-friendly, and EMI is available at selected hospitals. Good surgical care shouldn't be out of reach because of cost, and we work to keep it accessible without cutting corners on quality.",
     icon: <IndianRupee className="w-6 h-6" />,
     accentClass: "bg-gradient-to-br from-amber-100 to-orange-100",
   },

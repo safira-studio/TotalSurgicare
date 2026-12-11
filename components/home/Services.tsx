@@ -78,9 +78,9 @@ const Services = () => {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 lg:gap-6 text-center">
           <ServiceCard
-            description="Comprehensive testing with advanced tech and expert analysis — from routine check-ups to specialized diagnostics, delivering results you can trust."
+            description="Care for elderly family members, including home treatment and help with daily needs."
             icon={<Heart className="text-gray-600" size={16} />}
-            title="Diagnostics "
+            title="Elderly Care"
           />
           <BlueServiceCard
             description="From consultation and diagnosis to treatment with care and attention to detail."
@@ -92,7 +92,7 @@ const Services = () => {
             title="Advanced Surgery"
           />
           <ServiceCard
-            description="24/7 post-op care with expert nursing and advanced remote monitoring for a smooth, complete recovery."
+            description="Post-surgery care with nursing support for a smooth, complete recovery."
             icon={<Baby className="text-gray-600" size={16} />}
             title="Post Surgical Care"
           />
@@ -115,7 +115,7 @@ const Services = () => {
       </div>
       <div className="text-center mt-8 mx-auto">
         <p className="text-sm text-gray-500 mb-1">
-          We provide a full range of medical services — from consultation to
+          We provide a full range of medical services, from consultation to
           diagnosis and treatment.
         </p>
         <Button

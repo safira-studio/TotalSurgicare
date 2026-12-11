@@ -6,6 +6,7 @@ import { siteConfig } from "@/config/site";
 import { cities, toCitySlug } from "@/components/data/cities";
 import { resolveCityTreatment } from "@/components/data/cityTreatment";
 import { buildTreatmentSchema } from "@/components/city/schema";
+import { keyFactFaqs, keyFacts, seoTitle } from "@/components/data/keyFacts";
 
 const CITY = "mumbai" as const;
 
@@ -37,7 +38,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
         // `absolute` opts out of the root layout's "%s - <site name>" template —
         // resolved.meta.title already carries the brand name.
-        title: { absolute: resolved.meta.title },
+        title: {
+            absolute: seoTitle(
+                keyFacts[resolved.baseSlug].titleName ?? keyFacts[resolved.baseSlug].name,
+                "Mumbai",
+            ),
+        },
         description: resolved.meta.description,
         keywords: resolved.meta.keywords,
         alternates: { canonical: resolved.canonical },
@@ -59,7 +65,7 @@ export default async function MumbaiTreatmentPage({ params }: Props) {
         pageTitle: resolved.meta?.title ?? resolved.data.overview.title,
         pageDescription: resolved.meta?.description ?? resolved.data.overview.brief,
         procedureName: resolved.data.treatments.surgical[0]?.name ?? resolved.data.name,
-        faq: resolved.data.faq,
+        faq: keyFactFaqs(keyFacts[resolved.baseSlug]),
     });
 
     return (
@@ -68,7 +74,7 @@ export default async function MumbaiTreatmentPage({ params }: Props) {
                 built entirely from static, developer-authored data — never user input. */}
             <script type="application/ld+json">{JSON.stringify(schema)}</script>
             {/* Pass the BASE slug: <Content> uses it for image paths, not for the URL. */}
-            <Content data={resolved.data} slug={resolved.baseSlug} />
+            <Content city="Mumbai" data={resolved.data} slug={resolved.baseSlug} />
         </>
     );
 }

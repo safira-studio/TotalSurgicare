@@ -5,7 +5,7 @@ export const fistulaTreatmentMumbai: MedicalCondition = {
   slug: "fistula-treatment",
   name: "Fistula",
   overview: {
-    title: "Best Fistula Treatment in Mumbai with Advanced Laser Surgery",
+    title: "Fistula Treatment in Mumbai with Advanced Laser Surgery",
     brief:
       "Looking for fistula treatment in Mumbai? Total Surgicare provides comprehensive evaluation and treatment for anal fistulas, including minimally invasive and surgical treatment options for patients with persistent or recurring symptoms. Our surgical team evaluates the fistula's location, tract, severity, symptoms, and overall condition before recommending an appropriate treatment approach.",
     alternateNames: [
@@ -13,24 +13,6 @@ export const fistulaTreatmentMumbai: MedicalCondition = {
       { language: "Also called", name: "Fistula Laser Treatment" },
       { language: "Marathi", name: "गुदद्वाराचा फिस्टुला" },
       { language: "Hindi", name: "भगंदर का इलाज" },
-    ],
-    badges: [
-      {
-        title: "Minimally Invasive Treatment",
-        description: "Modern surgical techniques for suitable fistula cases",
-      },
-      {
-        title: "Experienced Proctologists",
-        description: "Specialized care for anal and colorectal conditions",
-      },
-      {
-        title: "Individual Treatment Planning",
-        description: "Treatment based on fistula location and complexity",
-      },
-      {
-        title: "Recovery Support",
-        description: "Post-treatment guidance and regular follow-up",
-      },
     ],
   },
   aboutCondition: {
@@ -350,48 +332,6 @@ export const fistulaTreatmentMumbai: MedicalCondition = {
       title: "Post-Treatment Guidance",
       description:
         "Support with wound care, bowel habits, recovery, and follow-up.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get fistula treatment in Mumbai?",
-      answer:
-        "Total Surgicare provides evaluation and treatment for anal fistulas in Mumbai. The surgical team assesses the fistula and recommends an appropriate treatment based on its location and complexity.",
-    },
-    {
-      question: "Can an anal fistula heal without surgery?",
-      answer:
-        "An established anal fistula usually does not heal permanently on its own because the abnormal tract can remain active. Proper evaluation is important to determine whether surgical treatment is required.",
-    },
-    {
-      question: "Is fistula surgery painful?",
-      answer:
-        "The procedure is performed under appropriate anaesthesia, so pain is generally controlled during surgery. Some discomfort may occur during recovery and can be managed according to the surgeon's instructions.",
-    },
-    {
-      question: "Is laser treatment suitable for every fistula?",
-      answer:
-        "No. Laser-assisted treatment is suitable only for selected cases. The surgeon evaluates the fistula tract, its location, complexity, and relationship with the anal sphincter before recommending a procedure.",
-    },
-    {
-      question: "How long does recovery take after fistula surgery?",
-      answer:
-        "Recovery varies depending on the type of fistula and procedure performed. Simple fistulas may have a different recovery period from complex or recurrent fistulas. Your surgeon will provide specific post-operative instructions.",
-    },
-    {
-      question: "Can a fistula come back after surgery?",
-      answer:
-        "Yes, recurrence is possible, particularly with complex or branching fistulas. Identifying the complete fistula tract and following post-treatment care instructions can help support successful healing.",
-    },
-    {
-      question: "What happens if a fistula is left untreated?",
-      answer:
-        "An untreated fistula may continue to cause pain, discharge, recurring infections, or abscess formation. In some cases, additional fistula tracts may develop.",
-    },
-    {
-      question: "How do I book an appointment for fistula treatment in Mumbai?",
-      answer:
-        "You can contact Total Surgicare to schedule a consultation with the proctology team in Mumbai. The surgeon can evaluate your symptoms and discuss the most suitable treatment options.",
     },
   ],
 };

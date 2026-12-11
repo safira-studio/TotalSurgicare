@@ -1,6 +1,6 @@
 import { MedicalCondition } from "@/types";
 
-export const umbillicalHerniaSurgery: MedicalCondition = {
+export const umbilicalHerniaSurgery: MedicalCondition = {
   id: "10",
   slug: "umbilical-hernia-treatment",
   name: "Umbilical Hernia",

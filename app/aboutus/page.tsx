@@ -1,3 +1,4 @@
+import ConfirmedStats from "@/components/home/ConfirmedStats";
 import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Heart, Award, Target, Shield, Clock } from "lucide-react";
@@ -97,7 +98,7 @@ const About = () => {
                 <p className="text-gray-600 text-center">
                   We treat every patient with empathy, respect, and dignity,
                   understanding that behind every medical case is a human being
-                  deserving of our best care.
+                  deserving of careful attention.
                 </p>
               </CardContent>
             </Card>
@@ -178,54 +179,8 @@ const About = () => {
           <h2 className="text-3xl font-bold text-center text-clinic-dark mb-12">
             Why Choose Total Surgicare?
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
-            <div className="text-center">
-              <div className="text-white bg-clinic-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl font-bold">15+</span>
-              </div>
-              <h3 className="text-xl font-semibold text-clinic-dark mb-2">
-                Years of Experience
-              </h3>
-              <p className="text-gray-600">
-                Serving the community with dedication and expertise
-              </p>
-            </div>
-
-            <div className="text-center">
-              <div className="text-white bg-clinic-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl font-bold">50+</span>
-              </div>
-              <h3 className="text-xl font-semibold text-clinic-dark mb-2">
-                Medical Specialists
-              </h3>
-              <p className="text-gray-600">
-                Expert doctors across multiple specializations
-              </p>
-            </div>
-
-            <div className="text-center">
-              <div className="text-white bg-clinic-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl font-bold">24/7</span>
-              </div>
-              <h3 className="text-xl font-semibold text-clinic-dark mb-2">
-                Emergency Care
-              </h3>
-              <p className="text-gray-600">
-                Round-the-clock emergency medical services
-              </p>
-            </div>
-
-            <div className="text-center">
-              <div className="text-white bg-clinic-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl font-bold">98%</span>
-              </div>
-              <h3 className="text-xl font-semibold text-clinic-dark mb-2">
-                Patient Satisfaction
-              </h3>
-              <p className="text-gray-600">
-                Consistently high ratings from our patients
-              </p>
-            </div>
+          <div className="mx-auto max-w-3xl px-4">
+            <ConfirmedStats />
           </div>
         </div>
       </section>

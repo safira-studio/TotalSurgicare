@@ -5,6 +5,7 @@ import allData from "@/components/data/index";
 import { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import { metadataMap } from "@/components/data/metadataMap";
+import { keyFactFaqs, keyFacts, seoTitle } from "@/components/data/keyFacts";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -24,8 +25,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
+  const name =
+    keyFacts[slug]?.titleName ??
+    keyFacts[slug]?.name ??
+    (await getDataFromSlug(slug))?.name;
+
   return {
-    title: metadata.title,
+    title: name
+      ? { absolute: seoTitle(name, "Pune & Mumbai") }
+      : metadata.title,
     description: metadata.description,
     keywords: metadata.keywords,
   };
@@ -39,7 +47,27 @@ export default async function ConditionsPage({ params }: Props) {
     notFound(); // shows 404 page
   }
 
-  return <Content data={data} slug={slug} />;
+  const facts = keyFacts[slug];
+
+  return (
+    <>
+      {facts && (
+        // Static, developer-authored data only, so a text child is safe.
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: keyFactFaqs(facts).map(({ question, answer }) => ({
+              "@type": "Question",
+              name: question,
+              acceptedAnswer: { "@type": "Answer", text: answer },
+            })),
+          })}
+        </script>
+      )}
+      <Content data={data} slug={slug} />
+    </>
+  );
 }
 
 async function getDataFromSlug(slug: string) {

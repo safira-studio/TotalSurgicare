@@ -4,6 +4,8 @@ import { GoogleTagManager } from "@next/third-parties/google";
 import Script from "next/script";
 import { useEffect, useState } from "react";
 
+import { trackLead } from "@/lib/track";
+
 const STORAGE_KEY = "ts-cookie-consent";
 
 type Consent = "granted" | "denied";
@@ -81,7 +83,7 @@ const Banner = ({ onAccept, onDecline }: BannerProps) => (
         </h2>
         <p className="mt-1 text-sm leading-relaxed text-gray-600">
           We&apos;d like to use analytics and advertising cookies to understand
-          how our site is used. They are optional — the site works fully without
+          how our site is used. They are optional, and the site works fully without
           them. See our{" "}
           <a className="font-semibold text-clinic-dark underline" href="/privacy-policy">
             Privacy Policy
@@ -129,6 +131,25 @@ export default function ConsentGate() {
       // Private mode or blocked storage: fall through and ask again.
     }
     setHydrated(true);
+  }, []);
+
+  // One delegated listener covers every call and WhatsApp link on the site.
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      // Doctor-to-patient messages in the staff apps are not leads.
+      if (/^\/(prescription|referral|opd-prescribing)/.test(location.pathname))
+        return;
+      const href = (event.target as Element)
+        .closest("a")
+        ?.getAttribute("href");
+
+      if (href?.startsWith("tel:")) trackLead("call");
+      else if (href?.includes("wa.me/")) trackLead("whatsapp");
+    };
+
+    document.addEventListener("click", onClick);
+
+    return () => document.removeEventListener("click", onClick);
   }, []);
 
   const choose = (value: Consent) => {

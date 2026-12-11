@@ -137,23 +137,8 @@ const CorporateTestingServices = () => {
                 Health Partnership
               </h3>
               <p className="text-gray-600 mt-2">
-                Join 500+ companies that trust us for their employee health
-                programs
+                Health check programmes for your employees
               </p>
-            </div>
-            <div className="space-y-4">
-              <div className="flex justify-between items-center">
-                <span className="text-gray-600">Companies Served</span>
-                <span className="font-bold text-clinic-dark">500+</span>
-              </div>
-              <div className="flex justify-between items-center">
-                <span className="text-gray-600">Employees Tested</span>
-                <span className="font-bold text-clinic-dark">50,000+</span>
-              </div>
-              <div className="flex justify-between items-center">
-                <span className="text-gray-600">Satisfaction Rate</span>
-                <span className="font-bold text-clinic-dark">98%</span>
-              </div>
             </div>
           </div>
         </div>

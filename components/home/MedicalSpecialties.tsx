@@ -119,7 +119,7 @@ const MedicalSpecialties = () => {
     {
       name: "Umbilical Hernia",
       icon: "/images/specialties/UmbilicalHernia.png",
-      link: "umbillical-hernia-surgery",
+      link: "umbilical-hernia-surgery",
     },
   ];
 

@@ -328,12 +328,12 @@ export const pilesTreatment: MedicalCondition = {
     {
       title: "Advanced Treatment Through Laser Surgery",
       description:
-        "At Total Surgicare, you can avoid conventional piles treatment surgery and opt to treat it within 15 minutes through our quick and laser treatment, which is painless and effective. After the procedure, you can go home on the same day.",
+        "Laser treatment for piles at our partner hospitals. Cash patients are in and out in about 4 hours; cashless patients stay 1 day.",
     },
     {
       title: "FREE Appointment with Experienced Proctologist",
       description:
-        "At Total Surgicare, we have expert proctologists with 8-15 years of experience who provide personalized piles treatment surgery and properly guide you through the pre and post-surgery process.",
+        "Our proctologists provide personalized piles treatment surgery and properly guide you through the pre and post-surgery process.",
     },
     {
       title: "Quick Recovery With Effective Results",
@@ -343,7 +343,7 @@ export const pilesTreatment: MedicalCondition = {
     {
       title: "End-to-End Process Assistance",
       description:
-        "Total Surgicare provides best-in-class insurance handling for all patients. We handle everything right from the paperwork to claim settlement with insurers so that you focus completely on the recovery process.",
+        "Total Surgicare provides insurance handling for all patients. We handle everything right from the paperwork to claim settlement with insurers so that you focus completely on the recovery process.",
     },
   ],
 };

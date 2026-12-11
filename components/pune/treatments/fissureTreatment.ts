@@ -5,18 +5,12 @@ export const fissureTreatmentPune: MedicalCondition = {
   slug: "fissure-treatment",
   name: "Fissure",
   overview: {
-    title: "Best Fissure Treatment in Pune – Painless Laser Surgery",
+    title: "Fissure Treatment in Pune – Laser Surgery",
     brief:
-      "Searching for the best fissure treatment in Pune? Total Surgicare's Wanowarie clinic offers advanced laser fissure surgery that heals painful tears in the anal lining with minimal downtime — most patients are back to normal life within a week.",
+      "Searching for fissure treatment in Pune? Total Surgicare's Wanowarie clinic offers advanced laser fissure surgery that heals painful tears in the anal lining with minimal downtime. Most patients are back to normal life within a week.",
     alternateNames: [
       { language: "Hindi", name: "भगंदर की दरार" },
       { language: "Marathi", name: "गुदा विदार" },
-    ],
-    badges: [
-      { title: "Minimally Invasive", description: "Precise laser technique" },
-      { title: "Modern Technology", description: "Advanced surgical equipment" },
-      { title: "Expert Proctologists", description: "Specialized fissure care" },
-      { title: "Fast Healing", description: "Reduced recovery time" },
     ],
   },
   aboutCondition: {
@@ -140,45 +134,16 @@ export const fissureTreatmentPune: MedicalCondition = {
   whyChooseUs: [
     {
       title: "Advanced Laser Sphincterotomy",
-      description: "Fast, precise treatment completed within minutes, with same-day discharge.",
+      description: "Laser treatment: cash patients are in and out in about 4 hours; cashless patients stay 1 day.",
     },
     {
       title: "FREE Consultation with Experienced Proctologists",
-      description: "8–15 years of specialized experience.",
+      description: "Consultation with our surgical team.",
     },
     { title: "Quick Recovery", description: "Most patients heal within a week." },
     {
       title: "End-to-End Insurance Assistance",
       description: "We manage claims and paperwork for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where is the best fissure treatment clinic in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers advanced laser fissure treatment, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Can fissures be treated without surgery?",
-      answer:
-        "Mild, acute fissures often respond to dietary changes and topical medication. Chronic or recurring fissures usually require laser sphincterotomy for lasting relief.",
-    },
-    {
-      question: "Is laser fissure surgery painful?",
-      answer:
-        "It is a minimally invasive, day-care procedure performed under local anesthesia with sedation, resulting in far less pain than traditional surgery.",
-    },
-    {
-      question: "How long does it take to recover from fissure surgery?",
-      answer: "Most patients recover within 5–7 days with laser sphincterotomy.",
-    },
-    {
-      question: "Does Total Surgicare accept insurance for fissure treatment in Pune?",
-      answer: "Yes, we assist with cashless and reimbursement claims and offer EMI options.",
-    },
-    {
-      question: "How do I book a consultation for fissure treatment in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our proctologists.",
     },
   ],
 };

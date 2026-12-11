@@ -15,17 +15,31 @@ import {
 import { MedicalCondition } from "@/types";
 import Insights from "@/components/conditions/insights";
 import FAQSection from "@/components/home/FAQSection";
+import { keyFactFaqs, keyFacts } from "@/components/data/keyFacts";
 
 type Props = {
   slug: string;
   data: MedicalCondition;
+  /** Set on city routes; the generic page covers both cities. */
+  city?: string;
 };
 
-export default async function Content({ slug, data }: Props) {
+export default async function Content({ slug, data, city }: Props) {
+  const facts = keyFacts[slug];
+  const heading = `${facts?.name ?? data.name} in ${city ?? "Pune & Mumbai"}`;
+  const faqs = facts ? keyFactFaqs(facts) : data.faq;
+  // Only confirmed recovery times are shown on pages that have confirmed facts.
+  const surgical = facts
+    ? data.treatments.surgical.map((treatment) => ({
+        ...treatment,
+        recoveryTime: facts.recovery ?? "Your doctor will advise",
+      }))
+    : data.treatments.surgical;
+
   return (
     <div>
       {/* Hero Section */}
-      <Hero {...data.overview} />
+      <Hero {...data.overview} facts={facts} title={heading} />
       {/* What is the condition section */}
       <InfoSection {...data.aboutCondition} slug={slug} />
       {/* food triggers */}
@@ -133,7 +147,7 @@ export default async function Content({ slug, data }: Props) {
           <div className="block md:hidden">
             <Carousel className="w-full relative overflow-hidden">
               <CarouselContent>
-                {data.treatments.surgical.map((treatment, index) => (
+                {surgical.map((treatment, index) => (
                   <CarouselItem key={index} className="flex justify-center">
                     <TreatmentCard
                       anesthesia={treatment.anesthesia}
@@ -155,7 +169,7 @@ export default async function Content({ slug, data }: Props) {
 
           {/* Desktop Grid View */}
           <div className="hidden md:grid md:grid-cols-1 lg:grid-cols-3 gap-6">
-            {data.treatments.surgical.map((treatment, index) => (
+            {surgical.map((treatment, index) => (
               <TreatmentCard
                 key={index}
                 anesthesia={treatment.anesthesia}
@@ -214,12 +228,12 @@ export default async function Content({ slug, data }: Props) {
       )}
       <Treatment name={data.name} whyUs={data.whyChooseUs} />
 
-      {data.faq && data.faq.length > 0 && (
+      {faqs && faqs.length > 0 && (
         <FAQSection
           description={`Answers to common questions about ${data.name.toLowerCase()} at Total Surgicare.`}
           eyebrow="FAQS"
-          faqs={data.faq}
-          heading={`Frequently Asked Questions — ${data.name}`}
+          faqs={faqs}
+          heading={`Frequently Asked Questions: ${data.name}`}
         />
       )}
     </div>

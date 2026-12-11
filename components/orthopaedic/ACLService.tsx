@@ -40,8 +40,8 @@ const ACLService = () => {
             </p>
             <p className="text-gray-600 mb-8">
               Using advanced arthroscopic methods, we replace the damaged
-              ligament with a graft — either from your own tissue (autograft) or
-              donor tissue (allograft) — ensuring a strong, durable repair. Our
+              ligament with a graft, either from your own tissue (autograft) or
+              donor tissue (allograft), ensuring a strong, durable repair. Our
               structured rehabilitation program gets you back to your sport
               faster and safer.
             </p>
@@ -104,14 +104,6 @@ const ACLService = () => {
                 <div className="h-3 w-3 bg-clinic-primary rounded-full" />
                 <span className="text-sm font-medium text-gray-700">
                   Minimally Invasive
-                </span>
-              </div>
-            </div>
-            <div className="absolute -top-4 -left-4 bg-white rounded-lg shadow-lg p-3 border border-clinic-primary/30">
-              <div className="flex items-center space-x-2">
-                <div className="h-3 w-3 bg-clinic-secondary rounded-full" />
-                <span className="text-sm font-medium text-gray-700">
-                  90%+ Success Rate
                 </span>
               </div>
             </div>

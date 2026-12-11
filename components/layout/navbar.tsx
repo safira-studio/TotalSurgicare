@@ -45,7 +45,7 @@ export const Navbar = () => {
       maxWidth="2xl"
       className="xl:px-10 transition-all duration-300"
     >
-      <NavbarContent justify="start">
+      <NavbarContent className="gap-2 sm:gap-4" justify="start">
         <NavbarBrand as="li" className="gap-3 max-w-fit">
           <NextLink href="/">
             <Image
@@ -59,7 +59,7 @@ export const Navbar = () => {
           </NextLink>
         </NavbarBrand>
 
-        <NavbarItem className="flex">
+        <NavbarItem className="hidden md:flex">
           <NextLink href="/prescription">
             <Button
               aria-label="Prescription"
@@ -170,18 +170,24 @@ export const Navbar = () => {
 
       <NavbarMenu id="main-navigation-menu">
         <div className="mx-4 mt-2 flex flex-col gap-2">
-          {isCityPage && (
-            <NavbarMenuItem className="mb-2">
-              <NextLink href="/contact" onClick={() => setIsMenuOpen(false)}>
-                <Button
-                  aria-label="Book Appointment"
-                  className="w-full rounded-full bg-clinic-primary hover:bg-clinic-dark text-white h-10 text-sm font-medium"
-                >
-                  Book Appointment
-                </Button>
-              </NextLink>
-            </NavbarMenuItem>
-          )}
+          <NavbarMenuItem className="mb-2 grid grid-cols-2 gap-2">
+            <NextLink href="/contact" onClick={() => setIsMenuOpen(false)}>
+              <Button
+                aria-label="Book Appointment"
+                className="w-full rounded-full bg-clinic-primary hover:bg-clinic-dark text-white h-10 px-2 text-sm font-medium"
+              >
+                Book Appointment
+              </Button>
+            </NextLink>
+            <NextLink href="/prescription" onClick={() => setIsMenuOpen(false)}>
+              <Button
+                aria-label="Prescription"
+                className="w-full rounded-full bg-clinic-secondary hover:bg-clinic-secondaryDark text-white h-10 px-2 text-sm font-medium"
+              >
+                Prescription
+              </Button>
+            </NextLink>
+          </NavbarMenuItem>
           {navItems.map((item, index) => (
             <NavbarMenuItem
               key={`${item.title}-${index}`}

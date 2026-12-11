@@ -5,15 +5,9 @@ export const lipomaRemovalPune: MedicalCondition = {
   slug: "lipoma",
   name: "Lipoma",
   overview: {
-    title: "Best Lipoma Removal Surgery in Pune – Painless & Scarless",
+    title: "Lipoma Removal Surgery in Pune – Surgical Excision",
     brief:
-      "Have a lipoma and looking for the best removal surgery in Pune? Total Surgicare's Wanowarie clinic offers safe, precise lipoma excision with minimal scarring, performed by experienced surgeons — most procedures are completed within 30 minutes.",
-    badges: [
-      { title: "Minimal Scarring", description: "Precise excision technique" },
-      { title: "Day-Care Procedure", description: "No hospital stay required" },
-      { title: "Expert Surgeons", description: "Specialized in soft tissue removal" },
-      { title: "Quick Recovery", description: "Back to routine within days" },
-    ],
+      "Have a lipoma and looking for removal surgery in Pune? Total Surgicare's Wanowarie clinic offers safe, precise lipoma excision with minimal scarring, performed by experienced surgeons. Most procedures are completed within 30 minutes.",
   },
   aboutCondition: {
     title: "What is a Lipoma?",
@@ -133,34 +127,6 @@ export const lipomaRemovalPune: MedicalCondition = {
     {
       title: "End-to-End Insurance Assistance",
       description: "We manage claims and paperwork for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get lipoma removal surgery in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers safe, scarless lipoma removal, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Is lipoma removal surgery painful?",
-      answer: "No, it's typically performed under local anesthesia as a day-care procedure with minimal discomfort.",
-    },
-    {
-      question: "Will the lipoma grow back after removal?",
-      answer:
-        "Complete surgical excision has a low recurrence rate. Our surgeons ensure the entire lipoma capsule is removed to minimize this risk.",
-    },
-    {
-      question: "How long does lipoma removal surgery take?",
-      answer: "Most lipoma removal procedures are completed within 30 minutes to an hour, depending on size and location.",
-    },
-    {
-      question: "Does Total Surgicare accept insurance for lipoma removal?",
-      answer: "Yes, we assist with cashless and reimbursement claims where applicable, and offer 0% interest EMI options.",
-    },
-    {
-      question: "How do I book a consultation for lipoma removal in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our surgical team.",
     },
   ],
 };

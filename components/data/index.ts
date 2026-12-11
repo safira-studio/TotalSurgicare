@@ -22,7 +22,7 @@ import { pilonidalSinusTreatment } from "./pilonida";
 import { rectalProlapse } from "./rectalProlapse";
 import { sebaceousCyst } from "./sebaceousCyst";
 import { staplerCircumcision } from "./stapleCircumcision";
-import { umbillicalHerniaSurgery } from "./umbilicalhernia";
+import { umbilicalHerniaSurgery } from "./umbilicalhernia";
 import { varicoseVeins } from "./varicosVeins";
 
 export default {
@@ -36,7 +36,7 @@ export default {
   gallBladderSurgery,
   appendectomy,
   inguinalHerniaSurgery,
-  umbillicalHerniaSurgery,
+  umbilicalHerniaSurgery,
   staplerCircumcision,
   kidneyStoneTreatmentRirspcnlursl,
   enlargedProstateSurgery,

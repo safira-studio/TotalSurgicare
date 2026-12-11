@@ -36,7 +36,7 @@ const EchoService = () => {
               cardiac imaging test that provides live, moving images of your
               heart. It allows our cardiologists to evaluate the structure and
               function of all four chambers, valves, and the surrounding
-              pericardium — without any radiation or invasive procedure.
+              pericardium, without any radiation or invasive procedure.
             </p>
             <p className="text-gray-600 mb-8">
               This is one of the most important and widely used diagnostic tools

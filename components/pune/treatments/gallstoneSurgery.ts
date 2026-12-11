@@ -5,18 +5,12 @@ export const gallstoneSurgeryPune: MedicalCondition = {
   slug: "gallstone-surgery",
   name: "Gallstone",
   overview: {
-    title: "Best Gallstone Surgery in Pune – Laparoscopic Treatment",
+    title: "Gallstone Surgery in Pune – Laparoscopic Treatment",
     brief:
-      "Dealing with gallstones and looking for the best surgical care in Pune? Total Surgicare's Wanowarie clinic offers advanced laparoscopic gallstone surgery — a minimally invasive procedure with small incisions, less pain, and a faster return to daily life.",
+      "Dealing with gallstones and looking for surgical care in Pune? Total Surgicare's Wanowarie clinic offers advanced laparoscopic gallstone surgery, a minimally invasive procedure with small incisions, less pain, and a faster return to daily life.",
     alternateNames: [
       { language: "Hindi", name: "पित्ताशय की पथरी" },
       { language: "Marathi", name: "पित्ताशयातील खडे" },
-    ],
-    badges: [
-      { title: "Minimally Invasive", description: "Small keyhole incisions" },
-      { title: "Modern Technology", description: "Advanced laparoscopic equipment" },
-      { title: "Expert Surgeons", description: "Specialized in gallbladder surgery" },
-      { title: "Fast Recovery", description: "Return to routine within a week" },
     ],
   },
   aboutCondition: {
@@ -138,41 +132,12 @@ export const gallstoneSurgeryPune: MedicalCondition = {
     },
     {
       title: "FREE Consultation with Experienced Surgeons",
-      description: "8–15 years of specialized experience.",
+      description: "Consultation with our surgical team.",
     },
     { title: "Quick Recovery", description: "Most patients resume normal activity within a week." },
     {
       title: "End-to-End Insurance Assistance",
       description: "We handle claims and paperwork for you.",
-    },
-  ],
-  faq: [
-    {
-      question: "Where can I get the best gallstone surgery in Pune?",
-      answer:
-        "Total Surgicare's clinic in Wanowarie, Pune offers laparoscopic gallstone surgery, serving patients across Kondhwa, Camp, Hadapsar, and East Pune.",
-    },
-    {
-      question: "Is laparoscopic gallstone surgery safe?",
-      answer:
-        "Yes, it's a well-established, minimally invasive procedure with a high success rate and low complication risk when performed by experienced surgeons.",
-    },
-    {
-      question: "How long is the hospital stay for gallbladder removal?",
-      answer: "Most laparoscopic cases involve a day-care or one-night stay, with recovery in about 5–7 days.",
-    },
-    {
-      question: "Can gallstones be treated without surgery?",
-      answer:
-        "Small, asymptomatic stones may be monitored, but symptomatic gallstones typically require surgical removal of the gallbladder for lasting relief.",
-    },
-    {
-      question: "Does Total Surgicare accept insurance for gallstone surgery?",
-      answer: "Yes, we assist with cashless and reimbursement claims and offer 0% interest EMI options.",
-    },
-    {
-      question: "How do I book a consultation for gallstone surgery in Pune?",
-      answer: "Call +91-9665551711 or book online for a free consultation with our surgical team.",
     },
   ],
 };
