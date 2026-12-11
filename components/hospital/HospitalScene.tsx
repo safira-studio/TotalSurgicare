@@ -43,8 +43,8 @@ export default function HospitalScene({ className }: { className?: string }) {
       </div>
 
       <div className={cn(glassCard, "right-[3%] top-[22%] w-[26%] max-sm:hidden")}>
-        <p className="text-[11px] font-medium text-white/85">Surgeries performed</p>
-        <p className="mt-0.5 text-xl font-bold">5,000+</p>
+        <p className="text-[11px] font-medium text-white/85">Surgeries coordinated</p>
+        <p className="mt-0.5 text-xl font-bold">200+</p>
         <div className="mt-2 flex h-10 items-end gap-1">
           {bars.map((height, i) => (
             <span

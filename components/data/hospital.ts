@@ -1,6 +1,6 @@
-// PLACEHOLDER: every number, qualification and equipment name in this file is
-// launch filler, not verified clinic data. Replace with real figures before the
-// pages are promoted to hospitals or referring doctors.
+// PLACEHOLDER: apart from hospitalStats, every qualification, claim and
+// equipment name in this file is
+// launch filler, not verified clinic data. Replace it before the pages are promoted to hospitals or referring doctors.
 
 import {
   BedDouble,
@@ -20,10 +20,10 @@ export interface HospitalStat {
   note: string;
 }
 
+// Same team-confirmed figures as the homepage (components/home/ConfirmedStats).
 export const hospitalStats: HospitalStat[] = [
-  { value: "5,000+", label: "Surgeries performed", note: "Across all specialities" },
-  { value: "50+", label: "Conditions treated", note: "From piles to cardiac care" },
-  { value: "10+", label: "Years of experience", note: "Combined surgical team" },
+  { value: "200+", label: "Surgeries coordinated", note: "Across our specialities" },
+  { value: "8", label: "Partner hospitals", note: "For admissions and surgery" },
   { value: "2", label: "Cities served", note: "Pune and Mumbai" },
 ];
 

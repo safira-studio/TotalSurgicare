@@ -113,7 +113,7 @@ export default function ForHospitalPage() {
 
       {/* Numbers */}
       <section aria-label="Total Surgicare in numbers" className="mx-auto max-w-7xl px-5 pb-16">
-        <dl className="grid gap-8 rounded-3xl bg-clinic-dark p-8 text-white sm:grid-cols-2 lg:grid-cols-4 lg:p-12">
+        <dl className="grid gap-8 rounded-3xl bg-clinic-dark p-8 text-white sm:grid-cols-3 lg:p-12">
           {hospitalStats.map((stat) => (
             <div key={stat.label} className="text-center lg:text-left">
               <dd className="text-4xl font-bold lg:text-5xl">{stat.value}</dd>
