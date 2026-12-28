@@ -130,7 +130,7 @@ export const pilesTreatmentPune: MedicalCondition = {
     },
     {
       title: "FREE Consultation with Experienced Surgeons",
-      description: "Years of dedicated proctology/colorectal surgery experience.",
+      description: "Your first call is with a doctor, and it is free.",
     },
     { title: "Quick Recovery", description: "Most patients return to normal diet and routine within days." },
     {

@@ -25,8 +25,7 @@ export const puneConfig: CityConfig = {
   },
 
   hero: {
-    title:
-      "Advanced Multispeciality Surgical Care in Pune with Expert Surgeons",
+    title: "Planned surgery in Pune, arranged end to end",
     description:
       "Advanced surgical treatment from experienced specialists at Total Surgicare, a trusted multispeciality hospital in Pune. We provide general surgery, laparoscopic and minimally invasive procedures, modern diagnostics and complete post-surgical care under one roof.",
   },

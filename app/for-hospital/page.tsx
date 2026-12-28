@@ -3,8 +3,6 @@ import Link from "next/link";
 import { ArrowUpRight, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 
 import { puneConfig } from "@/components/city/pune";
-import DoctorCard from "@/components/doctors/DoctorCard";
-import { doctors } from "@/components/data/doctors";
 import {
   advantages,
   equipment,
@@ -202,34 +200,6 @@ export default function ForHospitalPage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* Doctors */}
-      <section aria-labelledby="team-heading" className="mx-auto max-w-7xl px-5 py-16">
-        <SectionHeading
-          id="team-heading"
-          intro="Specialists who perform these procedures every week."
-          label="Our doctors"
-          title="The surgeons behind every referral"
-        />
-        <div className="flex flex-wrap justify-center gap-6">
-          {doctors.map((doctor) => (
-            <DoctorCard
-              key={doctor.slug}
-              className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
-              doctor={doctor}
-            />
-          ))}
-        </div>
-        <div className="mt-8 text-center">
-          <Link
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-clinic-dark hover:underline"
-            href="/doctors"
-          >
-            See the full team
-            <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
         </div>
       </section>
 
