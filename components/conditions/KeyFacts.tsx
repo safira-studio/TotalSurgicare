@@ -2,8 +2,7 @@ import { Check, MessageCircle, Phone } from "lucide-react";
 
 import {
   EMI_LINE,
-  PRICE_NOTE,
-  priceLine,
+  NO_PRICE_LINE,
   type KeyFacts as Facts,
 } from "@/components/data/keyFacts";
 import { siteConfig } from "@/config/site";
@@ -20,11 +19,8 @@ const KeyFacts = ({ facts }: { facts: Facts }) => {
   return (
     <div className="mb-6 rounded-2xl bg-white p-5 shadow-lg">
       <p className="text-lg lg:text-2xl font-bold text-clinic-accent">
-        {priceLine(facts)}
+        {NO_PRICE_LINE}
       </p>
-      {facts.price && (
-        <p className="mt-1 text-xs text-gray-600">{PRICE_NOTE}</p>
-      )}
       <ul className="mt-3 space-y-2">
         {points.map((point) => (
           <li key={point} className="flex gap-2 text-sm text-gray-700">

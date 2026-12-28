@@ -46,7 +46,7 @@ const Reason = ({ index, title, body, icon, accentClass }: ReasonProps) => (
 const reasons: Omit<ReasonProps, "index">[] = [
   {
     title: "Experienced Surgical Specialists & Personalized Care",
-    body: "Our surgeons have years of hands-on experience across multiple specialties, including minimally invasive procedures. We don't believe in one-size-fits-all treatment. Before any surgery, we review your medical history, current condition, and personal goals to plan an approach that fits you specifically. Our team also walks you through each step of the process, so you know what's happening and why, before, during, and after your surgery.",
+    body: "Our surgeons work across multiple specialties, including minimally invasive procedures. We don't believe in one-size-fits-all treatment. Before any surgery, we review your medical history, current condition, and personal goals to plan an approach that fits you specifically. Our team also walks you through each step of the process, so you know what's happening and why, before, during, and after your surgery.",
     icon: <UserRound className="w-6 h-6" />,
     accentClass: "bg-gradient-to-br from-blue-100 to-indigo-100",
   },

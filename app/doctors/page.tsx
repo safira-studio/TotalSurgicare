@@ -9,12 +9,12 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Our Doctors",
   description:
-    "Meet the surgeons and specialists at Total Surgicare: experienced consultants in general and laparoscopic surgery, urology, proctology, gynaecology and aesthetics.",
+    "Talk to a Total Surgicare doctor about planned surgery in Pune and Mumbai. The first call is free, and we call back within 2 hours, until 8 pm.",
   alternates: { canonical: "https://totalsurgicare.com/doctors" },
   openGraph: {
     title: "Our Doctors - Total Surgicare",
     description:
-      "Meet the surgeons and specialists at Total Surgicare in Pune and Mumbai.",
+      "Talk to a Total Surgicare doctor about planned surgery in Pune and Mumbai.",
     url: "https://totalsurgicare.com/doctors",
   },
 };
@@ -33,9 +33,8 @@ export default function DoctorsPage() {
           The people behind your care
         </h1>
         <p className="mx-auto mt-3 max-w-xl text-gray-600">
-          Every consultation and every operation is led by a specialist who
-          performs that procedure regularly, from first examination to the
-          follow-up visit.
+          Your first call is with a doctor, and it is free. We call back within
+          2 hours, until 8 pm.
         </p>
       </header>
 

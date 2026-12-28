@@ -14,7 +14,7 @@ import type { KeyFacts as Facts } from "@/components/data/keyFacts";
 interface Heroprops {
   /** Page H1: procedure and city. */
   title: string;
-  /** Confirmed price and stay. Replaces the intro and badges when present. */
+  /** Confirmed stay and recovery facts. Replaces the intro and badges when present. */
   facts?: Facts;
   brief: string;
   alternateNames?: {

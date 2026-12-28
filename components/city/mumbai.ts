@@ -23,8 +23,7 @@ export const mumbaiConfig: CityConfig = {
   },
 
   hero: {
-    title:
-      "Advanced Multispeciality Surgical Care in Mumbai with Expert Surgeons",
+    title: "Planned surgery in Mumbai, arranged end to end",
     description:
       "Receive advanced surgical treatment from experienced specialists at Total Surgicare, a trusted multispeciality hospital in Mumbai. We provide general surgery, laparoscopic surgery, modern diagnostic services, minimally invasive procedures, expert consultations, and comprehensive post-surgical care under one roof.",
   },

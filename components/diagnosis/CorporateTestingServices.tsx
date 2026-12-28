@@ -36,55 +36,46 @@ const CorporateTestingServices = () => {
     {
       name: "TOTALKAVACH Diabetic Screen",
       tests: "General Health: Urine Routine, Diabetes: Fasting Blood Sugar, HbA1c, Fasting Urine Glucose",
-      price: "₹340",
       employees: "21 Parameters",
     },
     {
       name: "TOTALKAVACH Vitamin Check",
       tests: "Bones: Calcium, Vitamins: Vitamin D (25-OH), Vitamin B12",
-      price: "₹990",
       employees: "3 Parameters",
     },
     {
       name: "TOTALKAVACH Dahlia",
       tests: "Heart: Lipid Profile, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, General Health: Urine Routine, CBC, Bones: Calcium",
-      price: "₹1440",
       employees: "53 Parameters",
     },
     {
       name: "Fever Panel",
       tests: "CBC, ESR, CRP, Urine Routine, SGPT, MP Antigen, Dengue IgG & IgM - Rapid, Dengue NS1 Antigen, Rapid Typhidot IgM, Widal",
-      price: "₹1450",
       employees: "45 Parameters",
     },
     {
       name: "TOTALKAVACH Daisy",
       tests: "Heart: Lipid Profile, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, HbA1c, General Health: Urine Routine, CBC, ESR, Bones: Calcium, Phosphorus, Vitamins: Vitamin D (25-OH), Vitamin B12, Anemia: Iron Studies",
-      price: "₹2550",
       employees: "79 Parameters",
     },
     {
       name: "TOTALKAVACH Lily",
       tests: "Heart: Lipid Profile, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, HbA1c, Bones: Calcium, General Health: Urine Routine, CBC, ESR",
-      price: "₹1740",
       employees: "74 Parameters",
     },
     {
       name: "TOTALKAVACH Orchid",
       tests: "Heart: Lipid Profile, HsCRP, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, HbA1c, General Health: Urine Routine, CBC, ESR, Bones: Calcium, Phosphorus, Vitamins: Vitamin D (25-OH), Vitamin B12, Anemia: Iron Studies, Allergy: Allergy Screen Adult",
-      price: "₹3250",
       employees: "81 Parameters",
     },
     {
       name: "TOTALKAVACH Aster (Male)",
       tests: "Heart: Lipid Profile, HsCRP, CPK, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, HbA1c, Hormones: Cortisol (Morning Sample), General Health: Urine Routine, CBC, ESR, Allergy: Allergy Screen - Adult, Bones: Calcium, Phosporus, RA-Factor, Vitamins: Vitamin D (25-OH), Vitamin B12, Anaemia: Iron Studies, Pancreas: Amylase, Lipase, Cancer: PSA Total",
-      price: "₹3850",
       employees: "89 Parameters",
     },
     {
       name: "TOTALKAVACH Lavender (Female)",
       tests: "Heart: Lipid Profile, HsCRP, CPK, Liver: LFT Gold, Kidney: KFT Gold, Thyroid: Thyroid Total (T3, T4 & TSH), Diabetes: Fasting Blood Sugar, HbA1c, Hormones: Cortisol (Morning Sample), General Health: Urine Routine, CBC, ESR, Allergy: Allergy Screen - Adult, Bones: Calcium, Phosporus, RA-Factor, Vitamins: Vitamin D (25-OH), Vitamin B12, Anaemia: Iron Studies, Pancreas: Amylase, Lipase, Cancer: CA-125, Hormones: FSH",
-      price: "₹3850",
       employees: "90 Parameters",
     },
   ];
@@ -158,10 +149,7 @@ const CorporateTestingServices = () => {
                     {pkg.name}
                   </CardTitle>
                   <div className="mt-4">
-                    <span className="text-3xl font-bold text-clinic-dark">
-                      {pkg.price}
-                    </span>
-                    <span className="text-gray-600 ml-2">{pkg.employees}</span>
+                    <span className="text-gray-600">{pkg.employees}</span>
                   </div>
                 </CardHeader>
                 <CardContent className="flex flex-col justify-between h-full">

@@ -1,14 +1,13 @@
 // Team-confirmed facts (website change document, updated 22 Nov 2026), keyed by
 // base treatment slug. Add nothing here that the team has not confirmed.
-// Piles, fissure and fistula have a fixed package price that is still to come:
-// add `price` when the team shares it.
+// No prices anywhere on the site (team decision, 16 Dec 2026): they are only
+// explained on the free doctor call.
 
 export interface KeyFacts {
   /** Procedure name used in headings and search titles. */
   name: string;
   /** Shorter name for the <title>, which must stay under 60 characters. */
   titleName?: string;
-  price?: string;
   stay?: string;
   /** Recovery line on the treatment cards. */
   recovery?: string;
@@ -23,7 +22,6 @@ export const keyFacts: Record<string, KeyFacts> = {
   "stapler-circumcision": {
     name: "Stapler & Laser Circumcision",
     titleName: "Circumcision",
-    price: "₹19,999",
     stay: "Surgery takes 10–15 minutes · home the same day (cash) / 1-day stay (cashless) · recovery in about 1 week",
     recovery: "About 1 week",
   },
@@ -32,17 +30,14 @@ export const keyFacts: Record<string, KeyFacts> = {
   "fistula-treatment": { name: "Fistula Treatment", stay: PILES_STAY },
   "gallstone-surgery": {
     name: "Gallstone Surgery",
-    price: "₹65,555",
     stay: GALL_STAY,
   },
   "gall-bladder-surgery": {
     name: "Gall Bladder Surgery",
-    price: "₹65,555",
     stay: GALL_STAY,
   },
   "varicose-veins": {
     name: "Varicose Veins Treatment",
-    price: "₹65,555",
     stay: "Laser treatment · cash: same-day discharge · cashless: 1-day stay",
   },
   "hernia-surgery": {
@@ -69,17 +64,12 @@ export const keyFacts: Record<string, KeyFacts> = {
     stay: "A single lipoma is usually removed in under an hour; multiple take longer",
   },
   "sebaceous-cyst": { name: "Sebaceous Cyst Removal" },
-  "enlarged-prostate-surgery": { name: "Prostate Surgery", price: "₹65,555" },
+  "enlarged-prostate-surgery": { name: "Prostate Surgery" },
   gynecomastia: { name: "Gynecomastia Surgery" },
 };
 
 export const NO_PRICE_LINE =
   "Price depends on your case. Ask on the free doctor call";
-
-export const priceLine = ({ price }: KeyFacts) =>
-  price ? `Package from ${price}*` : NO_PRICE_LINE;
-
-export const PRICE_NOTE = "*Private room extra; same price in Pune & Mumbai";
 
 export const CASHLESS_ANSWER =
   "We help arrange cashless mediclaim at our partner hospitals, subject to your policy and hospital eligibility. Share your policy details on the call and we'll check.";
@@ -97,9 +87,7 @@ export const seoTitle = (name: string, where: string) => {
 export const keyFactFaqs = (facts: KeyFacts) => [
   {
     question: `What does ${facts.name.toLowerCase()} cost?`,
-    answer: facts.price
-      ? `Packages start from ${facts.price}. A private room is extra, and the price is the same in Pune and Mumbai. Cashless prices follow your policy.`
-      : `${NO_PRICE_LINE}.`,
+    answer: `${NO_PRICE_LINE}.`,
   },
   ...(facts.stay
     ? [

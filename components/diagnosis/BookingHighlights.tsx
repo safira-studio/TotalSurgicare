@@ -92,8 +92,8 @@ const BookingHighlights = () => {
             Special Diagnostic Packages
           </h3>
           <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
-            Save up to 40% with our comprehensive health check-up packages.
-            Perfect for individuals, families, and corporate groups.
+            Comprehensive health check-up packages for individuals, families,
+            and corporate groups.
           </p>
           <div className="flex flex-wrap justify-center gap-4 ">
             <Button
